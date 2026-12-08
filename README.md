@@ -1,6 +1,6 @@
 # JK Branding website prototype
 
-A clickable website prototype for JK Branding (India) Pvt. Ltd., prepared by Wonder Media Solutions. Pages: Home, Work, four case studies (Shyamal Group, Orbit Seven, Atithi Heights, Senisto), Services, About and Contact. The idea: one team makes a brand at every size, from a 9 cm visiting card to a 150 m² exhibition stall, shown as a print proof sheet in JK's own colours.
+A clickable website prototype for JK Branding (India) Pvt. Ltd., prepared by Wonder Media Solutions. Pages: Home, Work, four case studies (Shyamal Group, Orbit Seven, Atithi Heights, Senisto), Services, About and Contact. The idea: one team makes a brand at every size, from a 9 cm visiting card to a 150 m² exhibition stall, shown as six real pieces on one gallery wall.
 
 All work, names and figures come from jkbrandingindia.com. No stock or AI-generated images are used. The forms are not connected.
 
