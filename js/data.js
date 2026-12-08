@@ -1,57 +1,158 @@
-/* Prototype data. Every stall, expo, size and venue below is taken from jkbrandingindia.com
-   (exhibition and stall pages, December 2026). Figures are to be confirmed with JK Branding. */
+/* Prototype data. Every client, expo, size, venue, image and quote below comes from
+   jkbrandingindia.com (December 2026). Case-study descriptions describe what the 3D designs show.
+   Figures are to be confirmed with JK Branding before launch. */
 window.JK = {
-  stats: [
-    { n: 17, suffix: '+', label: 'years in design, print and branding' },
-    { n: 30, suffix: '+', label: 'expos across India' },
-    { n: 50, suffix: '+', label: 'exhibition stall designs' },
-    { n: 13, suffix: '', label: 'cities across India' },
-    { n: 289, suffix: '', label: 'Google reviews' },
+  /* five stalls with full case-study pages */
+  cases: [
+    {
+      id: 'senisto', client: 'Senisto', sector: 'Sanitaryware', expo: 'Vibrant Buildcon', year: 2025, sqm: 84,
+      venue: 'Yashobhoomi Convention Centre', city: 'New Delhi',
+      line: 'A bathroom showroom, built for three days at Yashobhoomi.',
+      body: 'Senisto sells washbasins and sanitaryware in many colours and finishes. The stall works like a small showroom: arched bays in grey, terracotta and green hold the basins at eye level, wall-hung pieces line the back, and a lit counter at the front gives the sales team a place to start conversations.',
+      views: [
+        { img: 'img/cases/senisto-1.webp', cap: 'Front view from the aisle. The arched entrance carries the Senisto name.' },
+        { img: 'img/cases/senisto-2.webp', cap: 'Inside: basins grouped by colour, with seating for buyers.' },
+        { img: 'img/cases/senisto-3.webp', cap: 'Arched display bays and the reception counter.' },
+        { img: 'img/cases/senisto-4.webp', cap: 'Slatted partitions separate the display from the meeting area.' },
+      ],
+    },
+    {
+      id: 'alfa', client: 'Alfa Foundry Technologies', short: 'Alfa Foundry', sector: 'Foundry equipment', expo: 'IFFE Expo', year: 2025, sqm: 150,
+      venue: 'NSIC Ground', city: 'Rajkot',
+      line: 'Our largest stall on record: 150 m² on home ground in Rajkot.',
+      body: 'Alfa Foundry Technologies shared the stall with Induction Solution Pvt. Ltd. A curved white canopy carries both names around the stall, over an open floor with lounge seating for buyer meetings, screens at the corners and a reception desk at the front.',
+      views: [
+        { img: 'img/stalls/alfa.webp', cap: 'The full stall from above, with the canopy and seating areas.' },
+        { img: 'img/cases/alfa-1.webp', cap: 'Canopy with the Alfa and Induction Solution names.' },
+        { img: 'img/cases/alfa-2.webp', cap: 'Reception desk and the meeting lounge.' },
+        { img: 'img/cases/alfa-3.webp', cap: 'Plan view of the open floor.' },
+      ],
+    },
+    {
+      id: 'navitas', client: 'Navitas Solar', sector: 'Solar energy', expo: 'The Smarter India', year: 2025, sqm: 96,
+      venue: 'Helipad Exhibition Centre', city: 'Gandhinagar',
+      line: 'Solar modules up front, a quiet meeting room behind.',
+      body: 'For The Smarter India, Navitas Solar needed to show its modules and also hold serious sales meetings. Modules stand on round plinths along the front of the stall. Behind them, a timber-slatted cabin holds a bar counter, a staircase and a closed meeting room with the Navitas mark on the wall.',
+      views: [
+        { img: 'img/cases/navitas-2.webp', cap: 'The stall from above: modules on plinths, timber cabin behind.' },
+        { img: 'img/cases/navitas-1.webp', cap: 'Bar counter and staircase inside the cabin.' },
+        { img: 'img/cases/navitas-3.webp', cap: 'The closed meeting room.' },
+      ],
+    },
+    {
+      id: 'plasma', client: 'Plasma Induction (India)', short: 'Plasma Induction', sector: 'Induction furnaces', expo: 'IFFE Expo', year: 2025, sqm: 110,
+      venue: 'NSIC Ground', city: 'Rajkot',
+      line: 'The machines are the display.',
+      body: 'Plasma Induction makes induction furnaces, so the stall gives the equipment room to be seen. A white frame and an orange floor in the brand colour mark out 110 sq.m. The machines sit on the open floor, with a meeting room and a graphics wall telling buyers about exports to 15+ countries.',
+      views: [
+        { img: 'img/cases/plasma-1.webp', cap: 'Front elevation with the furnace equipment on show.' },
+        { img: 'img/cases/plasma-2.webp', cap: 'Entrance and reception in the brand orange.' },
+        { img: 'img/cases/plasma-3.webp', cap: 'The open floor from above.' },
+        { img: 'img/cases/plasma-4.webp', cap: 'Side view with the graphics wall.' },
+      ],
+    },
+    {
+      id: 'glowzia', client: 'Glowzia', sector: 'Salon & beauty', expo: 'Aakar Beauty Salon Expo', year: 2026, sqm: 27,
+      venue: 'Gujarat University Exhibition Centre', city: 'Ahmedabad',
+      line: 'A small stall that still feels like the brand.',
+      body: 'At 27 sq.m, every wall has to work. Deep green and blush pink panels follow the Glowzia packaging, lit shelves carry the full product range, and a counter at the front brings salon owners close enough to try the products.',
+      views: [
+        { img: 'img/cases/glowzia-1.webp', cap: 'Front view with the product counter.' },
+        { img: 'img/cases/glowzia-2.webp', cap: 'Elevation: green and pink panels with lit shelves.' },
+        { img: 'img/cases/glowzia-3.webp', cap: 'Corner view of the shelving.' },
+        { img: 'img/cases/glowzia-4.webp', cap: 'The stall from above.' },
+      ],
+    },
+  ],
+
+  /* every stall listed on the exhibition pages with expo, year, size and city */
+  stalls: [
+    { id: 'senisto', client: 'Senisto', expo: 'Vibrant Buildcon', year: 2025, sqm: 84, city: 'New Delhi', cat: 'building', img: 'img/stalls/senisto-sm.webp', case: 'senisto' },
+    { id: 'alfa', client: 'Alfa Foundry', expo: 'IFFE Expo', year: 2025, sqm: 150, city: 'Rajkot', cat: 'engineering', img: 'img/stalls/alfa-sm.webp', case: 'alfa' },
+    { id: 'navitas-smarter', client: 'Navitas Solar', expo: 'The Smarter India', year: 2025, sqm: 96, city: 'Gandhinagar', cat: 'solar', img: 'img/cases/navitas-2.webp', case: 'navitas' },
+    { id: 'plasma', client: 'Plasma Induction', expo: 'IFFE Expo', year: 2025, sqm: 110, city: 'Rajkot', cat: 'engineering', img: 'img/stalls/plasma-sm.webp', case: 'plasma' },
+    { id: 'glowzia', client: 'Glowzia', expo: 'Aakar Beauty Salon Expo', year: 2026, sqm: 27, city: 'Ahmedabad', cat: 'consumer', img: 'img/cases/glowzia-2.webp', case: 'glowzia' },
+    { id: 'sunbond-versil', client: 'Sunbond & Versil', expo: 'RIE Expo', year: 2026, sqm: 132, city: 'Greater Noida', cat: 'solar', img: 'img/stalls/sunbond-versil-sm.webp' },
+    { id: 'sunbond-smarter', client: 'Sunbond Solar', expo: 'The Smarter India', year: 2025, sqm: 108, city: 'Gandhinagar', cat: 'solar', img: 'img/stalls/sunbond-smarter-sm.webp' },
+    { id: 'dlight', client: 'D-Light Solar', expo: 'GPBO Business Expo', year: 2026, sqm: 108, city: 'Ahmedabad', cat: 'solar', img: 'img/stalls/dlight-sm.webp' },
+    { id: 'maharaja', client: 'Maharaja Industries', expo: 'Yarn Expo', year: 2025, sqm: 81, city: 'Surat', cat: 'textiles', img: 'img/stalls/maharaja-sm.webp' },
+    { id: 'pragati', client: 'Pragati Extrusion', expo: 'Hiplex', year: 2026, sqm: 63, city: 'Hyderabad', cat: 'engineering', img: 'img/stalls/pragati-sm.webp' },
+    { id: 'intoai', client: 'Into AI', expo: 'BVM Expo', year: 2026, sqm: 60, city: 'Delhi', cat: 'tech', img: 'img/stalls/intoai-sm.webp' },
+    { id: 'indabrator', client: 'Indabrator', expo: 'IFEX', year: 2025, sqm: 60, city: 'Mumbai', cat: 'engineering', img: 'img/stalls/indabrator-sm.webp' },
+    { id: 'shrinathji', client: 'Shrinathji Furniture', expo: 'GPBO Business Expo', year: 2026, sqm: 54, city: 'Ahmedabad', cat: 'building', img: 'img/stalls/shrinathji-sm.webp' },
+    { id: 'navitas-ecamex', client: 'Navitas Solar', expo: 'Ecamex', year: 2026, sqm: 45, city: 'Mumbai', cat: 'solar', img: 'img/stalls/navitas-ecamex-sm.webp' },
+    { id: 'livolla', client: 'Livolla Granito', expo: 'Vibrant Buildcon', year: 2025, sqm: 42, city: 'New Delhi', cat: 'building', img: 'img/stalls/livolla-sm.webp' },
+    { id: 'ruhi', client: 'Ruhi Ceramica', expo: 'Vibrant Buildcon', year: 2025, sqm: 42, city: 'New Delhi', cat: 'building', img: 'img/stalls/ruhi-sm.webp' },
+    { id: 'rahi', client: 'Rahi Solar', expo: 'REV Expo', year: 2026, sqm: 36, city: 'Lucknow', cat: 'solar', img: 'img/stalls/rahi-sm.webp' },
+    { id: 'sanatan', client: 'Sanatan', expo: 'Divyabhaskar Mega Property Expo', year: 2026, sqm: 32, city: 'Rajkot', cat: 'realestate', img: 'img/stalls/sanatan-sm.webp' },
+    { id: 'sunbond-maha', client: 'Sunbond Solar', expo: 'Maha Solar Expo', year: 2025, sqm: 30, city: 'Pune', cat: 'solar', img: 'img/stalls/sunbond-maha-sm.webp' },
+    { id: 'jayjalaram', client: 'Jay Jalaram Extrusions', expo: 'Jamnagar Tech-Fest', year: 2025, sqm: 27, city: 'Jamnagar', cat: 'engineering', img: 'img/stalls/jayjalaram-sm.webp' },
+    { id: 'rakshitam', client: 'Rakshitam Ecofibre', expo: 'Fibers & Yarns', year: 2025, sqm: 18, city: 'Mumbai', cat: 'textiles', img: 'img/stalls/rakshitam-sm.webp' },
+  ],
+
+  /* earlier stall designs from the "Our Exhibition Stall Design" page (no expo details published) */
+  earlier: [
+    { client: 'Western Railway', cat: 'government', img: 'img/earlier/western-railway.webp' },
+    { client: 'GeM, Government e Marketplace', cat: 'government', img: 'img/earlier/gem.webp' },
+    { client: 'Kich', cat: 'building', img: 'img/earlier/kich.webp' },
+    { client: 'Infinity Solutions', cat: 'tech', img: 'img/earlier/infinity.webp' },
+    { client: 'Passero', cat: 'building', img: 'img/earlier/passero.webp' },
+    { client: 'Ruhi & Sentica', cat: 'building', img: 'img/earlier/ruhi.webp' },
+    { client: 'Bitinng Special', cat: 'consumer', img: 'img/earlier/bitinng.webp' },
+    { client: 'TruptYum Foods', cat: 'consumer', img: 'img/earlier/truptyum.webp' },
   ],
 
   categories: [
-    { id: 'all', label: 'All work' },
+    { id: 'all', label: 'All' },
     { id: 'solar', label: 'Solar & energy' },
-    { id: 'engineering', label: 'Engineering & foundry' },
+    { id: 'engineering', label: 'Engineering' },
     { id: 'building', label: 'Building & interiors' },
     { id: 'textiles', label: 'Textiles' },
-    { id: 'tech', label: 'Tech & AI' },
+    { id: 'tech', label: 'Technology' },
+    { id: 'consumer', label: 'Food & consumer' },
+    { id: 'government', label: 'Government' },
     { id: 'realestate', label: 'Real estate' },
   ],
 
-  stalls: [
-    { id: 'senisto', client: 'Senisto', expo: 'Vibrant Buildcon', year: 2025, sqm: 84, venue: 'Yashobhoomi', city: 'New Delhi', cat: 'building' },
-    { id: 'alfa', client: 'Alfa Foundry', expo: 'IFFE Expo', year: 2025, sqm: 150, venue: 'NSIC Ground', city: 'Rajkot', cat: 'engineering' },
-    { id: 'navitas-ecamex', client: 'Navitas Solar', expo: 'Ecamex', year: 2026, sqm: 45, venue: 'Bombay Exhibition Centre', city: 'Mumbai', cat: 'solar' },
-    { id: 'maharaja', client: 'Maharaja Industries', expo: 'Yarn Expo', year: 2025, sqm: 81, venue: 'Surat International Exhibition Centre', city: 'Surat', cat: 'textiles' },
-    { id: 'sunbond-versil', client: 'Sunbond & Versil', expo: 'RIE Expo', year: 2026, sqm: 132, venue: 'India Expo Mart', city: 'Greater Noida', cat: 'solar' },
-    { id: 'livolla', client: 'Livolla Granito', expo: 'Vibrant Buildcon', year: 2025, sqm: 42, venue: 'Yashobhoomi', city: 'New Delhi', cat: 'building' },
-    { id: 'intoai', client: 'Into AI', expo: 'BVM Expo', year: 2026, sqm: 60, venue: 'BVM Expo', city: 'Delhi', cat: 'tech' },
-    { id: 'plasma', client: 'Plasma Induction', expo: 'IFFE Expo', year: 2025, sqm: 110, venue: 'NSIC Ground', city: 'Rajkot', cat: 'engineering' },
-    { id: 'rakshitam', client: 'Rakshitam Ecofibre', expo: 'Fibers & Yarns', year: 2025, sqm: 18, venue: 'Jio World Convention Centre', city: 'Mumbai', cat: 'textiles' },
-    { id: 'sunbond-smarter', client: 'Sunbond Solar', expo: 'The Smarter India', year: 2025, sqm: 108, venue: 'Helipad Exhibition Centre', city: 'Gandhinagar', cat: 'solar' },
-    { id: 'sanatan', client: 'Sanatan', expo: 'Divyabhaskar Mega Property Expo', year: 2026, sqm: 32, venue: 'Racecourse Ground', city: 'Rajkot', cat: 'realestate' },
-    { id: 'pragati', client: 'Pragati Extrusion', expo: 'Hiplex', year: 2026, sqm: 63, venue: 'Hiplex', city: 'Hyderabad', cat: 'engineering' },
-    { id: 'salesbot', client: 'Sales Bot', expo: 'Annual Education Summit', year: 2026, sqm: 49, venue: 'Yashobhoomi', city: 'New Delhi', cat: 'tech' },
-    { id: 'ruhi', client: 'Ruhi Ceramica', expo: 'Vibrant Buildcon', year: 2025, sqm: 42, venue: 'Yashobhoomi', city: 'New Delhi', cat: 'building' },
-    { id: 'navitas-smarter', client: 'Navitas Solar', expo: 'The Smarter India', year: 2025, sqm: 96, venue: 'Helipad Exhibition Centre', city: 'Gandhinagar', cat: 'solar' },
-    { id: 'indabrator', client: 'Indabrator', expo: 'IFEX', year: 2025, sqm: 60, venue: 'NESCO, Goregaon', city: 'Mumbai', cat: 'engineering' },
-    { id: 'shrinathji', client: 'Shrinathji Furniture', expo: 'GPBO Business Expo', year: 2026, sqm: 54, venue: 'Eka Club', city: 'Ahmedabad', cat: 'building' },
-    { id: 'dlight', client: 'D-Light Solar', expo: 'GPBO Business Expo', year: 2026, sqm: 108, venue: 'Eka Club', city: 'Ahmedabad', cat: 'solar' },
-    { id: 'jayjalaram', client: 'Jay Jalaram Extrusions', expo: 'Jamnagar Tech-Fest', year: 2025, sqm: 27, venue: 'GIDC', city: 'Jamnagar', cat: 'engineering' },
-    { id: 'rahi', client: 'Rahi Solar', expo: 'REV Expo', year: 2026, sqm: 36, venue: 'REV Expo', city: 'Lucknow', cat: 'solar' },
-    { id: 'sunbond-maha', client: 'Sunbond Solar', expo: 'Maha Solar Expo', year: 2025, sqm: 30, venue: 'Mahalunge', city: 'Pune', cat: 'solar' },
+  /* brand, print and outdoor work for real-estate developers (project pages on jkbrandingindia.com) */
+  projects: [
+    { id: 'orbit', name: 'Orbit Seven', what: 'Hoarding, brochure', kind: 'Commercial complex', imgs: ['orbit-hoarding', 'orbit-brochure'],
+      body: 'A commercial complex with flexible office space. Launch hoardings and the sales brochure.' },
+    { id: 'gokul', name: 'Gokul Haridwar Hills', what: 'Launch social campaign', kind: 'Residential', imgs: ['gokul-1', 'gokul-2', 'gokul-3'],
+      body: 'Apartments in Haridwar. A social media series for the launch.' },
+    { id: 'park', name: 'The Park', what: 'Rebrand, launch posters', kind: 'Residential', imgs: ['park-1', 'park-2'],
+      body: 'A rebrand to move the project upmarket, with posters for the launch.' },
+    { id: 'krishna', name: 'Krishna Bhumi', what: 'Newspaper ad, brochure', kind: 'Residential', imgs: ['krishna-ad', 'krishna-brochure'],
+      body: 'Newspaper advertising, brochures and digital campaigns for a residential project.' },
+    { id: 'wings', name: 'Wings Group', what: 'Digital screen, kiosk', kind: 'Developer, Rajkot', imgs: ['wings-screen', 'wings-kiosk'],
+      body: 'A Rajkot developer with 20 years of residential and commercial projects. Site screens, kiosks, video and social media.' },
+    { id: 'atithi', name: 'Atithi Heights', what: 'Stationery, brochure', kind: 'Residential', imgs: ['atithi-stationery', 'atithi-brochure'],
+      body: 'A full campaign for homes with amenities on a budget: stationery, brochure, digital and print.' },
   ],
 
-  heroStalls: ['senisto', 'alfa', 'sunbond-versil'],
-
-  /* hero: one real piece of work per service line */
-  heroSlides: [
-    { img: 'img/stalls/senisto.webp', kind: 'Exhibition stall', title: 'Senisto', meta: 'Vibrant Buildcon 2025 · 84 sq.m · New Delhi', fit: 'contain' },
-    { img: 'img/projects/orbit-hoarding.webp', kind: 'Hoarding', title: 'Orbit Seven', meta: 'Real-estate launch campaign', fit: 'cover' },
-    { img: 'img/stalls/alfa.webp', kind: 'Exhibition stall', title: 'Alfa Foundry', meta: 'IFFE Expo 2025 · 150 sq.m · Rajkot', fit: 'contain' },
-    { img: 'img/projects/atithi-brochure.webp', kind: 'Brochure', title: 'Atithi Heights', meta: 'Real-estate launch campaign', fit: 'cover' },
+  /* service lines, condensed from the service pages on jkbrandingindia.com */
+  services: [
+    { id: 'stalls', title: 'Exhibition stalls', line: 'Design, 3D, fabrication and on-site build.',
+      items: ['Stall design and 3D views', 'Working drawings', 'Fabrication and graphics', 'Installation and dismantling', 'Stalls from 18 to 150 m²'],
+      proof: ['senisto', 'alfa', 'navitas'], href: 'stalls.html' },
+    { id: 'brand', title: 'Brand identity & graphic design', line: 'The look your customers remember.',
+      items: ['Logos and brand identity', 'Stationery and visiting cards', 'Packaging and labels', 'Social media creatives'],
+      proofP: ['atithi/atithi-stationery', 'park/park-1'] },
+    { id: 'print', title: 'Print', line: 'Brochures and catalogues, printed and delivered.',
+      items: ['Brochures and catalogues', 'Pamphlets and flyers', 'Calendars, envelopes, bags', 'Print production'],
+      proofP: ['orbit/orbit-brochure', 'krishna/krishna-brochure'] },
+    { id: 'outdoor', title: 'Hoardings & kiosks', line: 'Your launch, seen from the road.',
+      items: ['Outdoor hoardings', 'Site kiosks and branding', 'Digital screens', 'Banners and standees'],
+      proofP: ['orbit/orbit-hoarding', 'wings/wings-kiosk'] },
+    { id: 'digital', title: 'Websites & digital marketing', line: 'Found on Google, followed on social.',
+      items: ['Website design and development', 'Search engine optimisation', 'Google Ads', 'Social media marketing'],
+      proofP: ['gokul'] },
+    { id: 'media', title: 'Ads, photo & video', line: 'Paper, magazine, radio, TV and cinema.',
+      items: ['Newspaper and magazine ads', 'Radio, TV and cinema ads', 'Product and event photography', 'Videography'],
+      proofP: ['krishna/krishna-ad', 'wings/wings-screen'] },
   ],
+
+  clients: ['Western Railway', 'RDSO', 'Container Corporation of India', 'GeM', 'Laghu Udyog Bharati', 'Navitas Solar', 'Sunbond Solar', 'Alfa Foundry', 'Plasma Induction', 'Senisto', 'Livolla Granito', 'Ruhi Ceramica', 'Maharaja Industries', 'Rakshitam Ecofibre', 'Pragati Extrusion', 'Indabrator', 'D-Light Solar', 'Into AI', 'Kich', 'TruptYum Foods', 'Wings Group', 'Orbit Seven'],
 
   /* expos per city, counted from the exhibition pages */
   cities: [
@@ -67,68 +168,29 @@ window.JK = {
     { name: 'Jaipur', lon: 75.79, lat: 26.91, expos: ['Engi-Expo'] },
     { name: 'Lucknow', lon: 80.95, lat: 26.85, expos: ['REV Expo'] },
     { name: 'Raipur', lon: 81.63, lat: 21.25, expos: ['EQ C2Z Expo'] },
-    { name: 'Coimbatore', lon: 76.96, lat: 11.0, expos: ['Inter Foundry Exhibition'] },
+    { name: 'Coimbatore', lon: 76.96, lat: 11, expos: ['Inter Foundry Exhibition'] },
   ],
 
   /* simplified outline of India (lon, lat), hand-traced for a dot-matrix map */
-  outline: [
-    [74.0, 37.0], [77.8, 35.5], [78.9, 33.3], [79.5, 32.5], [78.8, 31.0], [80.2, 30.2], [81.1, 30.0], [83.3, 28.4], [84.8, 27.4], [86.9, 27.0],
-    [88.1, 26.5], [88.1, 27.9], [88.9, 27.3], [89.8, 26.8], [92.0, 26.9], [93.8, 27.8], [95.3, 29.0], [96.6, 28.6], [97.3, 28.2], [96.0, 27.2],
-    [95.2, 26.6], [94.6, 25.2], [94.6, 24.2], [93.4, 23.6], [93.3, 22.3], [92.6, 21.9], [92.3, 23.3], [91.8, 24.1], [91.3, 25.1], [90.2, 25.2],
-    [89.8, 25.9], [88.6, 26.2], [88.3, 25.3], [88.8, 24.3], [88.7, 23.2], [89.0, 22.0], [88.2, 21.6], [87.0, 21.2], [86.6, 20.4], [85.2, 19.5],
-    [84.0, 18.3], [82.4, 17.0], [81.3, 16.2], [80.2, 15.4], [80.3, 13.4], [79.9, 11.9], [79.8, 10.3], [79.0, 9.4], [78.2, 8.9], [77.5, 8.1],
-    [76.6, 8.9], [76.2, 10.0], [75.6, 11.6], [74.8, 12.9], [74.3, 14.4], [73.7, 15.8], [73.3, 17.2], [72.9, 18.9], [72.8, 20.4], [72.6, 21.4],
-    [72.3, 22.2], [72.0, 21.6], [71.3, 20.9], [70.4, 20.8], [69.6, 21.6], [69.0, 22.4], [69.9, 22.8], [69.0, 22.8], [68.3, 23.5], [68.8, 24.3],
-    [70.2, 24.4], [71.1, 24.6], [70.6, 25.7], [70.0, 26.5], [70.3, 27.8], [71.9, 28.0], [72.9, 29.7], [73.9, 30.3], [74.6, 31.1], [75.3, 32.3],
-    [74.6, 32.8], [74.1, 33.8], [73.8, 34.6],
-  ],
-
-  process: [
-    { n: '01', title: 'Brief & floor plan', body: 'Your expo, stall number, size, open sides and the organiser’s layout. One form, no back-and-forth.' },
-    { n: '02', title: '3D concept', body: 'A render of your stall from the aisle, with your products, graphics and lighting in place.' },
-    { n: '03', title: 'Detailing', body: 'Working drawings, materials and graphics signed off before anything is cut.' },
-    { n: '04', title: 'Fabrication', body: 'Built and checked, then packed for the venue.' },
-    { n: '05', title: 'On-site build', body: 'Installed before the show opens, and dismantled when it closes.' },
-  ],
-
-  realEstate: [
-    { name: 'Gokul Haridwar Hills', what: 'Launch social campaign', imgs: ['gokul-1', 'gokul-2', 'gokul-3'] },
-    { name: 'The Park', what: 'Launch posters', imgs: ['park-1', 'park-2'] },
-    { name: 'Orbit Seven', what: 'Hoarding & brochure', imgs: ['orbit-hoarding', 'orbit-brochure'] },
-    { name: 'Krishna Bhumi', what: 'Newspaper ad & brochure', imgs: ['krishna-ad', 'krishna-brochure'] },
-    { name: 'Wings', what: 'Digital screen & kiosk', imgs: ['wings-screen', 'wings-kiosk'] },
-    { name: 'Atithi Heights', what: 'Stationery & brochure', imgs: ['atithi-stationery', 'atithi-brochure'] },
-  ],
+  outline: [[74,37], [77.8,35.5], [78.9,33.3], [79.5,32.5], [78.8,31], [80.2,30.2], [81.1,30], [83.3,28.4], [84.8,27.4], [86.9,27], [88.1,26.5], [88.1,27.9], [88.9,27.3], [89.8,26.8], [92,26.9], [93.8,27.8], [95.3,29], [96.6,28.6], [97.3,28.2], [96,27.2], [95.2,26.6], [94.6,25.2], [94.6,24.2], [93.4,23.6], [93.3,22.3], [92.6,21.9], [92.3,23.3], [91.8,24.1], [91.3,25.1], [90.2,25.2], [89.8,25.9], [88.6,26.2], [88.3,25.3], [88.8,24.3], [88.7,23.2], [89,22], [88.2,21.6], [87,21.2], [86.6,20.4], [85.2,19.5], [84,18.3], [82.4,17], [81.3,16.2], [80.2,15.4], [80.3,13.4], [79.9,11.9], [79.8,10.3], [79,9.4], [78.2,8.9], [77.5,8.1], [76.6,8.9], [76.2,10], [75.6,11.6], [74.8,12.9], [74.3,14.4], [73.7,15.8], [73.3,17.2], [72.9,18.9], [72.8,20.4], [72.6,21.4], [72.3,22.2], [72,21.6], [71.3,20.9], [70.4,20.8], [69.6,21.6], [69,22.4], [69.9,22.8], [69,22.8], [68.3,23.5], [68.8,24.3], [70.2,24.4], [71.1,24.6], [70.6,25.7], [70,26.5], [70.3,27.8], [71.9,28], [72.9,29.7], [73.9,30.3], [74.6,31.1], [75.3,32.3], [74.6,32.8], [74.1,33.8], [73.8,34.6]],
 
   /* Google reviews shown on their homepage widget ("Excellent, based on 289 reviews") */
   reviews: [
     { q: 'High-quality stall design and timely installation.', who: 'Hitesh Sagpariya', tag: 'Exhibition stall' },
+    { q: 'Very experienced team for exhibition stall design.', who: 'CA Hiren Bhagiya', tag: 'Exhibition stall' },
+    { q: 'Timely delivery and excellent print quality.', who: 'Shivam Investment', tag: 'Print' },
     { q: 'Highly recommended for professional graphic designing.', who: 'Manish Ghadiya', tag: 'Graphic design' },
     { q: 'Clean and professional WordPress website delivered.', who: 'Hiten Gondaliya', tag: 'Website' },
-    { q: 'Timely delivery and excellent print quality.', who: 'Shivam Investment', tag: 'Print' },
-    { q: 'Very experienced team for exhibition stall design.', who: 'CA Hiren Bhagiya', tag: 'Exhibition stall' },
     { q: 'SEO work done properly and systematically.', who: 'Maruti Label', tag: 'SEO' },
   ],
 
-  /* services, from the footer list and homepage copy on jkbrandingindia.com */
-  services: [
-    { title: 'Exhibition stalls', body: 'Stall design, 3D concepts, fabrication and on-site build at expos across India.', img: 'img/stalls/alfa-sm.webp', contain: true, href: '#work' },
-    { title: 'Hoardings & kiosks', body: 'Outdoor hoardings, site kiosks and digital screens for launches.', img: 'img/projects/orbit-hoarding.webp', href: '#realestate' },
-    { title: 'Brand identity & print', body: 'Logos, stationery, brochures, visiting cards, calendars and envelopes.', img: 'img/projects/atithi-stationery.webp', href: '#realestate' },
-    { title: 'Websites, SEO & digital marketing', body: 'Website development, search engine optimisation and social media campaigns.', img: 'img/projects/gokul-1.webp', href: '#quote' },
-    { title: 'Media, photo & video', body: 'Magazine, radio and cinema ads, photography and videography.', img: 'img/projects/krishna-ad.webp', href: '#quote' },
-  ],
-
-  serviceOptions: ['Exhibition stall', 'Branding & print', 'Hoardings & kiosks', 'Website & digital', 'Photo, video & ads'],
-
-  clients: ['Navitas Solar', 'Sunbond', 'Alfa Foundry', 'Plasma Induction', 'Senisto', 'Livolla Granito', 'Maharaja Industries', 'Rakshitam Ecofibre', 'Into AI', 'Pragati Extrusion', 'Western Railway', 'RDSO', 'Indabrator', 'D-Light Solar'],
-
-  upcoming: ['Vibrant Buildcon', 'IFEX', 'Ecamex', 'Maha Solar Expo', 'The Smarter India', 'IFFE Expo', 'Yarn Expo', 'RIE Expo', 'Plast Show', 'Hiplex', 'Other / not listed'],
+  serviceOptions: ['Exhibition stall', 'Branding & print', 'Hoardings & kiosks', 'Website & digital', 'Ads, photo & video'],
+  expoOptions: ['Vibrant Buildcon', 'IFEX', 'Ecamex', 'Maha Solar Expo', 'The Smarter India', 'IFFE Expo', 'Yarn Expo', 'RIE Expo', 'Plast Show', 'Hiplex', 'Other / not listed'],
 
   offices: [
-    { city: 'Rajkot (head office)', addr: 'Office 1104, Wings Business Bay, near ITC Fortune Hotel, 150 ft Ring Road, Rajkot 360004' },
-    { city: 'Ahmedabad', addr: 'Office 1102, Shivam Trade Center, beside One World West, Bopal, Ahmedabad 380058' },
-    { city: 'Jamnagar', addr: 'Royal Empire, FF-2, near Avadh Honda Showroom, Ranjit Sagar Road, Jamnagar 361005' },
-    { city: 'Delhi', addr: 'Saket, New Delhi 110030' },
+    { city: 'Rajkot', role: 'Head office', addr: 'Office 1104, Wings Business Bay, near ITC Fortune Hotel, 150 ft Ring Road, Mavdi, Rajkot 360004', tel: '+91 91049 63161' },
+    { city: 'Ahmedabad', addr: 'Office 1102, Shivam Trade Center, beside One World West, Bopal, Ahmedabad 380058', tel: '+91 95864 99001' },
+    { city: 'Jamnagar', addr: 'Royal Empire, FF-2, near Avadh Honda Showroom, Ranjit Sagar Road, Jamnagar 361005', tel: '+91 93133 72525' },
+    { city: 'Delhi', addr: 'Saket, New Delhi 110030', tel: '+91 95123 16777' },
   ],
 };

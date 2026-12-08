@@ -3,239 +3,380 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JK Branding: graphic design, printing, digital marketing and exhibition stalls (prototype)</title>
-  <meta name="description" content="Homepage prototype for JK Branding (India) Pvt. Ltd., Rajkot. Graphic design, printing, digital marketing and exhibition stalls.">
+  <title>JK Branding: brand design, print and exhibition stalls, Rajkot (prototype)</title>
+  <meta name="description" content="JK Branding is a design studio from Rajkot: brand identity, print, hoardings, websites and exhibition stalls across India.">
   <meta name="robots" content="noindex">
   <link rel="icon" href="img/favicon.png">
   <link rel="stylesheet" href="vendor/lenis.css">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body data-page="home">
   <a class="skip" href="#main">Skip to content</a>
+  <div class="wipe" aria-hidden="true"></div>
 
-  <div class="proto-note" role="note">
-    <span>Homepage prototype for discussion.</span>
-    <span class="proto-note__sep" aria-hidden="true"></span>
-    <span>Prepared by Wonder Media Solutions, Dec 2026. All work and details from jkbrandingindia.com</span>
-  </div>
+  <div class="proto-note" role="note">Website redesign prototype for JK Branding, by Wonder Media Solutions, December 2026. All work, names and figures come from jkbrandingindia.com.</div>
 
-  <div class="topbar">
-    <div class="topbar__in">
-      <span class="topbar__where">Rajkot &middot; Ahmedabad &middot; Jamnagar &middot; Delhi</span>
-      <a href="tel:+919104963161">+91 91049 63161</a>
-      <a href="mailto:info@jkbrandingindia.com">info@jkbrandingindia.com</a>
+  <header class="hdr" data-header>
+    <div class="hdr__in">
+      <a class="hdr__logo" href="index.html" aria-label="JK Branding, home"><img src="img/logo-ink.png" alt="JK Branding (India) Private Limited" width="160" height="36"></a>
+      <nav class="hdr__nav" aria-label="Main">
+        <a href="work.html">Work</a>
+        <a href="stalls.html">Exhibition stalls</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="hdr__cta" href="contact.html">Start a project <span class="arr" aria-hidden="true">&rarr;</span></a>
+      <button class="hdr__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu-btn>Menu</button>
     </div>
-  </div>
-
-  <header class="site-header" data-header>
-    <a class="brand" href="#top" aria-label="JK Branding, home">
-      <img src="img/logo-ink.png" alt="JK Branding (India) Private Limited" width="160" height="36">
-    </a>
-    <nav class="nav" aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#work">Exhibition stalls</a>
-      <a href="#realestate">Projects</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn btn--solid btn--sm" href="#quote">Get a quote</a>
   </header>
 
+  <div class="menu" id="menu" hidden data-menu>
+    <nav aria-label="Mobile">
+      <a href="index.html">Home</a>
+      <a href="work.html">Work</a>
+      <a href="stalls.html">Exhibition stalls</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <p class="menu__foot"><a href="tel:+919104963161">+91 91049 63161</a><br><a href="mailto:info@jkbrandingindia.com">info@jkbrandingindia.com</a></p>
+  </div>
+
   <main id="main">
-    <!-- HERO -->
-    <section class="hero" id="top">
-      <div class="hero__copy">
-        <h1 class="hero__title" data-split>Build your brand&rsquo;s journey with us.</h1>
-        <p class="hero__lede">Graphic design, printing, digital marketing and exhibition stalls, from one team with 17+ years of experience.</p>
-        <div class="hero__actions">
-          <a class="btn btn--solid" href="#quote">Get a quote</a>
-          <a class="btn btn--ghost" href="#work">See our work <span aria-hidden="true">&darr;</span></a>
-        </div>
-      </div>
-      <figure class="hero__stage" aria-live="polite">
-        <div class="hero__frame" data-hero-slides></div>
-        <figcaption class="spec" data-hero-spec></figcaption>
-        <div class="hero__pager" data-hero-pager></div>
-      </figure>
-    </section>
 
-    <!-- IN SHORT -->
-    <section class="facts section" aria-label="JK Branding in short">
-      <p class="facts__text">For <b>17+ years</b> we have worked in graphic design, printing and brand development. We have designed stalls for <b>30+ expos</b> in <b>13 cities</b>, for clients such as Western Railway, RDSO, Navitas Solar and Alfa Foundry. On Google, our clients rate us <b>Excellent</b> across <b>289 reviews</b>.</p>
-      <p class="facts__award"><img src="img/mark.png" alt="" width="26" height="22">Awarded Best Creative &amp; Innovative Branding Agency of the Year</p>
-    </section>
-
-    <!-- SERVICES -->
-    <section class="section" id="services">
-      <div class="section__head">
-        <h2 class="h2">Our services</h2>
-        <p class="note">From a visiting card to a 150&nbsp;sq.m exhibition stall, every job is designed and delivered by the same team.</p>
-      </div>
-      <ul class="svc" data-services></ul>
-    </section>
-
-    <!-- WORK -->
-    <section class="work section" id="work">
-      <div class="section__head">
-        <h2 class="h2">Recent exhibition stalls</h2>
-        <p class="note">3D designs from expos across India, with the expo, size and city for each.</p>
-      </div>
-      <div class="filters" role="toolbar" aria-label="Filter stalls by industry" data-filters></div>
-      <ul class="grid" data-grid></ul>
-    </section>
-
-    <!-- REAL ESTATE / PROJECTS -->
-    <section class="re" id="realestate">
-      <div class="re__head">
-        <h2 class="h2">Real-estate launches</h2>
-        <p class="re__lede">Hoardings, brochures, newspaper ads, social media and site branding for real-estate developers.</p>
-      </div>
-      <div class="re__rail" data-re></div>
-    </section>
-
-    <!-- PROCESS -->
-    <section class="process" id="process">
-      <div class="process__pin">
-        <div class="process__intro">
-          <h2 class="h2">How a stall project works</h2>
-        </div>
-        <ol class="process__track" data-process></ol>
+    <section class="hero wrap">
+      <h1 class="hero__h" data-split>We design brands, and the stalls they stand&nbsp;in.</h1>
+      <div class="hero__side">
+        <p class="hero__lede">JK Branding is a design studio from Rajkot. For 17+ years we have made logos, brochures, hoardings, websites and exhibition stalls for businesses across India.</p>
+        <p class="hero__links"><a class="link" href="#selected">See the work <span class="arr" aria-hidden="true">&rarr;</span></a><a class="link" href="stalls.html">Plan a stall <span class="arr" aria-hidden="true">&rarr;</span></a></p>
       </div>
     </section>
 
-    <!-- MAP -->
-    <section class="map section" id="map">
-      <div class="section__head">
-        <h2 class="h2">30+ expos in 13 cities</h2>
-      </div>
-      <div class="map__body">
-        <svg class="map__svg" viewBox="0 0 600 680" role="img" aria-label="Map of India with the cities where JK Branding has built stalls" data-map></svg>
-        <div class="map__list" data-map-list></div>
-      </div>
-    </section>
-
-    <!-- CLIENTS -->
-    <section class="clients" aria-labelledby="cl-h">
-      <h2 class="clients__h" id="cl-h">Some of the brands we have worked with</h2>
-      <div class="marquee"><div class="marquee__track" data-marquee></div></div>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="section about" id="about">
-      <figure class="about__photo">
-        <img src="img/office.webp" alt="JK Branding office reception with the company logo" width="1100" height="1100" loading="lazy">
-      </figure>
-      <div>
-        <h2 class="h2">Your trusted partner for your business</h2>
-        <p class="about__lede">JK Branding was started by the Sakariya brothers, Mr. Saral Sakariya and Mr. Bhavesh Sakariya, with a single service. It has grown into a team for graphic design, printing, digital marketing and exhibition stalls, with 17+ years of experience.</p>
-        <p class="about__wow">Our goal is simple: to make our customers feel <span>WoW</span>.</p>
-        <ul class="about__facts">
-          <li><b>17+</b><span>years of experience</span></li>
-          <li><b>4</b><span>offices: Rajkot, Ahmedabad, Jamnagar, Delhi</span></li>
-          <li><b>8</b><span>services under one roof</span></li>
+    <section class="reel wrap" aria-label="Recent stalls" data-reel='[{&quot;id&quot;:&quot;senisto&quot;,&quot;name&quot;:&quot;Senisto&quot;,&quot;meta&quot;:&quot;Vibrant Buildcon, New Delhi · 2025 · 84 m²&quot;},{&quot;id&quot;:&quot;alfa&quot;,&quot;name&quot;:&quot;Alfa Foundry&quot;,&quot;meta&quot;:&quot;IFFE Expo, Rajkot · 2025 · 150 m²&quot;},{&quot;id&quot;:&quot;navitas&quot;,&quot;name&quot;:&quot;Navitas Solar&quot;,&quot;meta&quot;:&quot;The Smarter India, Gandhinagar · 2025 · 96 m²&quot;},{&quot;id&quot;:&quot;plasma&quot;,&quot;name&quot;:&quot;Plasma Induction&quot;,&quot;meta&quot;:&quot;IFFE Expo, Rajkot · 2025 · 110 m²&quot;},{&quot;id&quot;:&quot;glowzia&quot;,&quot;name&quot;:&quot;Glowzia&quot;,&quot;meta&quot;:&quot;Aakar Beauty Salon Expo, Ahmedabad · 2026 · 27 m²&quot;}]'>
+      <div class="reel__frame" data-reveal>
+        <ul class="reel__slides">
+          <li class="reel__slide is-on" data-slide>
+            <img src="img/cases/senisto-1.webp" alt="3D design of the Senisto stall" fetchpriority="high">
+          </li>
+          <li class="reel__slide" data-slide>
+            <img src="img/stalls/alfa.webp" alt="3D design of the Alfa Foundry Technologies stall" loading="lazy">
+          </li>
+          <li class="reel__slide" data-slide>
+            <img class="is-fill" src="img/cases/navitas-2.webp" alt="3D design of the Navitas Solar stall" loading="lazy">
+          </li>
+          <li class="reel__slide" data-slide>
+            <img src="img/cases/plasma-1.webp" alt="3D design of the Plasma Induction (India) stall" loading="lazy">
+          </li>
+          <li class="reel__slide" data-slide>
+            <img src="img/cases/glowzia-1.webp" alt="3D design of the Glowzia stall" loading="lazy">
+          </li>
         </ul>
       </div>
+      <div class="reel__bar">
+        <p class="reel__count"><span data-reel-n>01</span> / 05</p>
+        <p class="reel__cap"><a href="case-senisto.html" data-reel-link><strong data-reel-name>Senisto</strong> <span class="meta" data-reel-meta>Vibrant Buildcon, New Delhi · 2025 · 84 m²</span></a></p>
+        <p class="reel__ctrl"><button type="button" data-reel-prev aria-label="Previous stall">Prev</button><button type="button" data-reel-next aria-label="Next stall">Next</button></p>
+      </div>
     </section>
 
-    <!-- REVIEWS -->
-    <section class="reviews section" aria-labelledby="rev-h">
-      <div class="section__head">
-        <h2 class="h2" id="rev-h">What clients say on Google</h2>
-      </div>
-      <ul class="reviews__list" data-reviews></ul>
+    <section class="intro wrap">
+      <p class="intro__text" data-lines>Since the Sakariya brothers started with a single service, we have designed <b>50+ stalls</b> for <b>30+ expos</b> in <b>13 cities</b>, from 18&nbsp;m&sup2; booths to a 150&nbsp;m&sup2; stall in Rajkot. Clients include <b>Western Railway</b>, <b>RDSO</b> and <b>Navitas Solar</b>, and our <b>289 Google reviews</b> rate us Excellent.</p>
+      <p class="intro__award"><img src="img/mark.png" alt="" width="28" height="24">Awarded Best Creative &amp; Innovative Branding Agency of the Year</p>
     </section>
 
-    <!-- QUOTE -->
-    <section class="quote section" id="quote">
-      <div class="quote__intro">
-        <h2 class="h2">Tell us about your project</h2>
-        <p class="note">Share a few details and our team will call you back. For an exhibition stall, attach the organiser&rsquo;s floor plan if you have it.</p>
-        <p class="quote__alt">Prefer to talk? <a href="tel:+919104963161">+91 91049 63161</a> &middot; <a href="https://wa.me/919104963161" rel="noopener">WhatsApp</a></p>
+    <section class="sel wrap" id="selected" aria-labelledby="sel-h">
+      <div class="head">
+        <h2 class="h2" id="sel-h" data-split>Selected stalls</h2>
+        <a class="link" href="work.html">All work <span class="arr" aria-hidden="true">&rarr;</span></a>
       </div>
-      <form class="form" data-form novalidate>
-        <fieldset class="field field--wide">
-          <legend>What do you need?</legend>
-          <div class="seg seg--wrap" role="radiogroup" data-service></div>
-        </fieldset>
-        <div class="field field--wide" data-stall-only>
-          <label for="f-expo">Which expo?</label>
-          <select id="f-expo" name="expo" required data-expo-select></select>
+      <div class="sel__grid">
+        <a class="cc cc--a" href="case-senisto.html">
+          <span class="cc__frame" data-reveal><img src="img/cases/senisto-1.webp" alt="3D design of the Senisto stall at Vibrant Buildcon 2025" loading="lazy"></span>
+          <span class="cc__txt"><strong class="cc__name">Senisto</strong><span class="meta">Vibrant Buildcon, New Delhi &middot; 2025 &middot; 84&nbsp;m&sup2;</span><span class="cc__line">A bathroom showroom, built for three days at Yashobhoomi.</span></span>
+        </a>
+        <a class="cc cc--b" href="case-alfa.html">
+          <span class="cc__frame" data-reveal><img src="img/stalls/alfa.webp" alt="3D design of the Alfa Foundry Technologies stall at IFFE Expo 2025" loading="lazy"></span>
+          <span class="cc__txt"><strong class="cc__name">Alfa Foundry</strong><span class="meta">IFFE Expo, Rajkot &middot; 2025 &middot; 150&nbsp;m&sup2;</span><span class="cc__line">Our largest stall on record: 150 m² on home ground in Rajkot.</span></span>
+        </a>
+        <a class="cc cc--c" href="case-navitas.html">
+          <span class="cc__frame" data-reveal><img class="is-fill" src="img/cases/navitas-2.webp" alt="3D design of the Navitas Solar stall at The Smarter India 2025" loading="lazy"></span>
+          <span class="cc__txt"><strong class="cc__name">Navitas Solar</strong><span class="meta">The Smarter India, Gandhinagar &middot; 2025 &middot; 96&nbsp;m&sup2;</span><span class="cc__line">Solar modules up front, a quiet meeting room behind.</span></span>
+        </a>
+        <a class="cc cc--d" href="case-plasma.html">
+          <span class="cc__frame" data-reveal><img src="img/cases/plasma-1.webp" alt="3D design of the Plasma Induction (India) stall at IFFE Expo 2025" loading="lazy"></span>
+          <span class="cc__txt"><strong class="cc__name">Plasma Induction</strong><span class="meta">IFFE Expo, Rajkot &middot; 2025 &middot; 110&nbsp;m&sup2;</span><span class="cc__line">The machines are the display.</span></span>
+        </a>
+        <a class="cc cc--e" href="case-glowzia.html">
+          <span class="cc__frame" data-reveal><img src="img/cases/glowzia-1.webp" alt="3D design of the Glowzia stall at Aakar Beauty Salon Expo 2026" loading="lazy"></span>
+          <span class="cc__txt"><strong class="cc__name">Glowzia</strong><span class="meta">Aakar Beauty Salon Expo, Ahmedabad &middot; 2026 &middot; 27&nbsp;m&sup2;</span><span class="cc__line">A small stall that still feels like the brand.</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="ix wrap" aria-labelledby="ix-h">
+      <div class="head">
+        <h2 class="h2" id="ix-h" data-split>Expo index</h2>
+        <p class="head__note">Every stall we have published, with the expo, city and size. Point at a row to see the design.</p>
+      </div>
+      <div class="ix__head" aria-hidden="true"><span>Client</span><span>Expo</span><span>City</span><span>Year</span><span>Size</span></div>
+      <ol class="ix__list" data-index>
+          <li><a class="ix__row" href="#" data-view="sunbond-versil" data-img="img/stalls/sunbond-versil-sm.webp" data-cat="solar">
+            <span class="ix__thumb"><img src="img/stalls/sunbond-versil-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Sunbond &amp; Versil</span>
+            <span class="ix__expo">RIE Expo<span class="ix__mo">, Greater Noida &middot; 2026</span></span>
+            <span class="ix__city">Greater Noida</span>
+            <span class="ix__year">2026</span>
+            <span class="ix__size">132&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="#" data-view="dlight" data-img="img/stalls/dlight-sm.webp" data-cat="solar">
+            <span class="ix__thumb"><img src="img/stalls/dlight-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">D-Light Solar</span>
+            <span class="ix__expo">GPBO Business Expo<span class="ix__mo">, Ahmedabad &middot; 2026</span></span>
+            <span class="ix__city">Ahmedabad</span>
+            <span class="ix__year">2026</span>
+            <span class="ix__size">108&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="#" data-view="pragati" data-img="img/stalls/pragati-sm.webp" data-cat="engineering">
+            <span class="ix__thumb"><img src="img/stalls/pragati-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Pragati Extrusion</span>
+            <span class="ix__expo">Hiplex<span class="ix__mo">, Hyderabad &middot; 2026</span></span>
+            <span class="ix__city">Hyderabad</span>
+            <span class="ix__year">2026</span>
+            <span class="ix__size">63&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="#" data-view="intoai" data-img="img/stalls/intoai-sm.webp" data-cat="tech">
+            <span class="ix__thumb"><img src="img/stalls/intoai-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Into AI</span>
+            <span class="ix__expo">BVM Expo<span class="ix__mo">, Delhi &middot; 2026</span></span>
+            <span class="ix__city">Delhi</span>
+            <span class="ix__year">2026</span>
+            <span class="ix__size">60&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="#" data-view="shrinathji" data-img="img/stalls/shrinathji-sm.webp" data-cat="building">
+            <span class="ix__thumb"><img src="img/stalls/shrinathji-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Shrinathji Furniture</span>
+            <span class="ix__expo">GPBO Business Expo<span class="ix__mo">, Ahmedabad &middot; 2026</span></span>
+            <span class="ix__city">Ahmedabad</span>
+            <span class="ix__year">2026</span>
+            <span class="ix__size">54&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="#" data-view="navitas-ecamex" data-img="img/stalls/navitas-ecamex-sm.webp" data-cat="solar">
+            <span class="ix__thumb"><img src="img/stalls/navitas-ecamex-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Navitas Solar</span>
+            <span class="ix__expo">Ecamex<span class="ix__mo">, Mumbai &middot; 2026</span></span>
+            <span class="ix__city">Mumbai</span>
+            <span class="ix__year">2026</span>
+            <span class="ix__size">45&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="#" data-view="rahi" data-img="img/stalls/rahi-sm.webp" data-cat="solar">
+            <span class="ix__thumb"><img src="img/stalls/rahi-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Rahi Solar</span>
+            <span class="ix__expo">REV Expo<span class="ix__mo">, Lucknow &middot; 2026</span></span>
+            <span class="ix__city">Lucknow</span>
+            <span class="ix__year">2026</span>
+            <span class="ix__size">36&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="#" data-view="sanatan" data-img="img/stalls/sanatan-sm.webp" data-cat="realestate">
+            <span class="ix__thumb"><img src="img/stalls/sanatan-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Sanatan</span>
+            <span class="ix__expo">Divyabhaskar Mega Property Expo<span class="ix__mo">, Rajkot &middot; 2026</span></span>
+            <span class="ix__city">Rajkot</span>
+            <span class="ix__year">2026</span>
+            <span class="ix__size">32&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="case-glowzia.html" data-img="img/cases/glowzia-2.webp" data-cat="consumer">
+            <span class="ix__thumb"><img src="img/cases/glowzia-2.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Glowzia<em>Case study</em></span>
+            <span class="ix__expo">Aakar Beauty Salon Expo<span class="ix__mo">, Ahmedabad &middot; 2026</span></span>
+            <span class="ix__city">Ahmedabad</span>
+            <span class="ix__year">2026</span>
+            <span class="ix__size">27&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="case-alfa.html" data-img="img/stalls/alfa-sm.webp" data-cat="engineering">
+            <span class="ix__thumb"><img src="img/stalls/alfa-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Alfa Foundry<em>Case study</em></span>
+            <span class="ix__expo">IFFE Expo<span class="ix__mo">, Rajkot &middot; 2025</span></span>
+            <span class="ix__city">Rajkot</span>
+            <span class="ix__year">2025</span>
+            <span class="ix__size">150&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="case-plasma.html" data-img="img/stalls/plasma-sm.webp" data-cat="engineering">
+            <span class="ix__thumb"><img src="img/stalls/plasma-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Plasma Induction<em>Case study</em></span>
+            <span class="ix__expo">IFFE Expo<span class="ix__mo">, Rajkot &middot; 2025</span></span>
+            <span class="ix__city">Rajkot</span>
+            <span class="ix__year">2025</span>
+            <span class="ix__size">110&nbsp;m&sup2;</span>
+          </a></li>
+          <li><a class="ix__row" href="#" data-view="sunbond-smarter" data-img="img/stalls/sunbond-smarter-sm.webp" data-cat="solar">
+            <span class="ix__thumb"><img src="img/stalls/sunbond-smarter-sm.webp" alt="" loading="lazy"></span>
+            <span class="ix__client">Sunbond Solar</span>
+            <span class="ix__expo">The Smarter India<span class="ix__mo">, Gandhinagar &middot; 2025</span></span>
+            <span class="ix__city">Gandhinagar</span>
+            <span class="ix__year">2025</span>
+            <span class="ix__size">108&nbsp;m&sup2;</span>
+          </a></li>
+      </ol>
+      <p class="ix__more"><a class="link" href="work.html#index">Full index, 29 stalls <span class="arr" aria-hidden="true">&rarr;</span></a></p>
+    </section>
+
+    <section class="svc wrap" aria-labelledby="svc-h">
+      <div class="head">
+        <h2 class="h2" id="svc-h" data-split>What we do</h2>
+        <p class="head__note">From a visiting card to a 150&nbsp;m&sup2; stall, the same team designs and delivers it.</p>
+      </div>
+      <ol class="svc__list">
+        <li><a class="svc__row" href="services.html#stalls">
+          <span class="svc__n">01</span>
+          <span class="svc__t">Exhibition stalls</span>
+          <span class="svc__items">Stall design and 3D views &middot; Working drawings &middot; Fabrication and graphics &middot; Installation and dismantling &middot; Stalls from 18 to 150 m²</span>
+          <span class="arr" aria-hidden="true">&rarr;</span>
+        </a></li>
+        <li><a class="svc__row" href="services.html#brand">
+          <span class="svc__n">02</span>
+          <span class="svc__t">Brand identity &amp; graphic design</span>
+          <span class="svc__items">Logos and brand identity &middot; Stationery and visiting cards &middot; Packaging and labels &middot; Social media creatives</span>
+          <span class="arr" aria-hidden="true">&rarr;</span>
+        </a></li>
+        <li><a class="svc__row" href="services.html#print">
+          <span class="svc__n">03</span>
+          <span class="svc__t">Print</span>
+          <span class="svc__items">Brochures and catalogues &middot; Pamphlets and flyers &middot; Calendars, envelopes, bags &middot; Print production</span>
+          <span class="arr" aria-hidden="true">&rarr;</span>
+        </a></li>
+        <li><a class="svc__row" href="services.html#outdoor">
+          <span class="svc__n">04</span>
+          <span class="svc__t">Hoardings &amp; kiosks</span>
+          <span class="svc__items">Outdoor hoardings &middot; Site kiosks and branding &middot; Digital screens &middot; Banners and standees</span>
+          <span class="arr" aria-hidden="true">&rarr;</span>
+        </a></li>
+        <li><a class="svc__row" href="services.html#digital">
+          <span class="svc__n">05</span>
+          <span class="svc__t">Websites &amp; digital marketing</span>
+          <span class="svc__items">Website design and development &middot; Search engine optimisation &middot; Google Ads &middot; Social media marketing</span>
+          <span class="arr" aria-hidden="true">&rarr;</span>
+        </a></li>
+        <li><a class="svc__row" href="services.html#media">
+          <span class="svc__n">06</span>
+          <span class="svc__t">Ads, photo &amp; video</span>
+          <span class="svc__items">Newspaper and magazine ads &middot; Radio, TV and cinema ads &middot; Product and event photography &middot; Videography</span>
+          <span class="arr" aria-hidden="true">&rarr;</span>
+        </a></li>
+      </ol>
+    </section>
+
+    <section class="re" aria-labelledby="re-h">
+      <div class="wrap">
+        <div class="head head--dark">
+          <h2 class="h2" id="re-h" data-split>Real-estate launches</h2>
+          <p class="head__note">Hoardings, brochures, newspaper ads, site screens and social media for developers in Gujarat.</p>
         </div>
-        <div class="field" data-stall-only>
-          <label for="f-size">Stall size (sq.m)</label>
-          <input id="f-size" name="size" type="number" min="6" max="500" inputmode="numeric" placeholder="e.g. 36" required data-size-field>
-        </div>
-        <fieldset class="field" data-stall-only>
-          <legend>Open sides</legend>
-          <div class="seg" role="radiogroup">
-            <label><input type="radio" name="sides" value="1"><span>1</span></label>
-            <label><input type="radio" name="sides" value="2" checked><span>2</span></label>
-            <label><input type="radio" name="sides" value="3"><span>3</span></label>
-            <label><input type="radio" name="sides" value="4"><span>Island</span></label>
-          </div>
-        </fieldset>
-        <div class="field">
-          <label for="f-name">Your name</label>
-          <input id="f-name" name="name" autocomplete="name" required>
-        </div>
-        <div class="field">
-          <label for="f-phone">Phone / WhatsApp</label>
-          <input id="f-phone" name="phone" type="tel" autocomplete="tel" required>
-        </div>
-        <div class="field field--wide">
-          <label for="f-file" data-file-label>Floor plan (optional)</label>
-          <input id="f-file" name="plan" type="file" accept=".pdf,.jpg,.jpeg,.png,.dwg">
-        </div>
-        <div class="field field--wide form__foot">
-          <button class="btn btn--solid" type="submit">Send enquiry</button>
-          <p class="form__msg" role="status" data-form-msg></p>
-        </div>
-      </form>
+      </div>
+      <div class="re__rail" data-drag>
+        <figure class="re__item">
+          <span class="re__img"><img src="img/projects/orbit-hoarding.webp" alt="Orbit Seven: Hoarding, brochure" loading="lazy"></span>
+          <figcaption><strong>Orbit Seven</strong><span>Hoarding, brochure</span></figcaption>
+        </figure>
+        <figure class="re__item">
+          <span class="re__img"><img src="img/projects/gokul-1.webp" alt="Gokul Haridwar Hills: Launch social campaign" loading="lazy"></span>
+          <figcaption><strong>Gokul Haridwar Hills</strong><span>Launch social campaign</span></figcaption>
+        </figure>
+        <figure class="re__item">
+          <span class="re__img"><img src="img/projects/park-1.webp" alt="The Park: Rebrand, launch posters" loading="lazy"></span>
+          <figcaption><strong>The Park</strong><span>Rebrand, launch posters</span></figcaption>
+        </figure>
+        <figure class="re__item">
+          <span class="re__img"><img src="img/projects/krishna-ad.webp" alt="Krishna Bhumi: Newspaper ad, brochure" loading="lazy"></span>
+          <figcaption><strong>Krishna Bhumi</strong><span>Newspaper ad, brochure</span></figcaption>
+        </figure>
+        <figure class="re__item">
+          <span class="re__img"><img src="img/projects/wings-screen.webp" alt="Wings Group: Digital screen, kiosk" loading="lazy"></span>
+          <figcaption><strong>Wings Group</strong><span>Digital screen, kiosk</span></figcaption>
+        </figure>
+        <figure class="re__item">
+          <span class="re__img"><img src="img/projects/atithi-stationery.webp" alt="Atithi Heights: Stationery, brochure" loading="lazy"></span>
+          <figcaption><strong>Atithi Heights</strong><span>Stationery, brochure</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="roster wrap" aria-labelledby="ro-h">
+      <h2 class="roster__h" id="ro-h">Clients include</h2>
+      <p class="roster__list"><span>Western Railway</span> <span>RDSO</span> <span>Container Corporation of India</span> <span>GeM</span> <span>Laghu Udyog Bharati</span> <span>Navitas Solar</span> <span>Sunbond Solar</span> <span>Alfa Foundry</span> <span>Plasma Induction</span> <span>Senisto</span> <span>Livolla Granito</span> <span>Ruhi Ceramica</span> <span>Maharaja Industries</span> <span>Rakshitam Ecofibre</span> <span>Pragati Extrusion</span> <span>Indabrator</span> <span>D-Light Solar</span> <span>Into AI</span> <span>Kich</span> <span>TruptYum Foods</span> <span>Wings Group</span> <span>Orbit Seven</span></p>
+    </section>
+
+    <section class="studio wrap" aria-labelledby="st-h">
+      <figure class="studio__photo" data-reveal><img src="img/office.webp" alt="Reception of the JK Branding office in Rajkot" loading="lazy"></figure>
+      <div class="studio__txt">
+        <h2 class="h2" id="st-h" data-split>A studio in Rajkot.</h2>
+        <p>JK Branding was started by Saral Sakariya and Bhavesh Sakariya with a single service. Today one team, with offices in Rajkot, Ahmedabad, Jamnagar and Delhi, handles design, print, digital marketing and exhibition stalls, so a brand looks the same on a brochure, a hoarding and a stall at the other end of the country.</p>
+        <p class="wow">Our goal is simple: to make our customers feel <span>WoW</span>.</p>
+        <a class="link" href="about.html">About the studio <span class="arr" aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="rev wrap" aria-labelledby="rev-h">
+      <div class="head">
+        <h2 class="h2" id="rev-h" data-split>289 Google reviews, rated Excellent.</h2>
+      </div>
+      <ul class="rev__list">
+          <li><blockquote><p>&ldquo;High-quality stall design and timely installation.&rdquo;</p></blockquote><p class="meta">Hitesh Sagpariya &middot; Exhibition stall</p></li>
+          <li><blockquote><p>&ldquo;Very experienced team for exhibition stall design.&rdquo;</p></blockquote><p class="meta">CA Hiren Bhagiya &middot; Exhibition stall</p></li>
+          <li><blockquote><p>&ldquo;Timely delivery and excellent print quality.&rdquo;</p></blockquote><p class="meta">Shivam Investment &middot; Print</p></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="footer" id="contact">
-    <div class="footer__top">
-      <img src="img/logo-white.png" alt="JK Branding (India) Private Limited" width="200" height="45">
-      <p class="footer__big">Let&rsquo;s build your brand&rsquo;s journey.</p>
-      <div class="footer__contact">
-        <a href="tel:+919104963161">+91 91049 63161</a>
-        <a href="mailto:info@jkbrandingindia.com">info@jkbrandingindia.com</a>
-        <div class="footer__social">
+  <footer class="ftr">
+    <section class="ftr__cta" aria-labelledby="ftr-h">
+      <h2 class="ftr__big" id="ftr-h" data-split>Got an expo, a launch or a new brand coming up?</h2>
+      <div class="ftr__reach">
+        <p class="ftr__lede">Tell us the date and what you need, and the team will call you back.</p>
+        <button class="ftr__mail" type="button" data-copy="info@jkbrandingindia.com"><span>info@jkbrandingindia.com</span><em data-copy-label>Copy</em></button>
+        <p class="ftr__links"><a href="tel:+919104963161">+91 91049 63161</a><a href="https://wa.me/919104963161" rel="noopener">WhatsApp</a><a href="contact.html">Project form <span class="arr" aria-hidden="true">&rarr;</span></a></p>
+      </div>
+    </section>
+    <div class="ftr__base">
+      <ul class="ftr__offices">
+        <li><strong>Rajkot</strong><span>Office 1104, Wings Business Bay, near ITC Fortune Hotel, 150 ft Ring Road, Mavdi, Rajkot 360004</span><a href="tel:+919104963161">+91 91049 63161</a></li>
+        <li><strong>Ahmedabad</strong><span>Office 1102, Shivam Trade Center, beside One World West, Bopal, Ahmedabad 380058</span><a href="tel:+919586499001">+91 95864 99001</a></li>
+        <li><strong>Jamnagar</strong><span>Royal Empire, FF-2, near Avadh Honda Showroom, Ranjit Sagar Road, Jamnagar 361005</span><a href="tel:+919313372525">+91 93133 72525</a></li>
+        <li><strong>Delhi</strong><span>Saket, New Delhi 110030</span><a href="tel:+919512316777">+91 95123 16777</a></li>
+      </ul>
+      <div class="ftr__row">
+        <img src="img/logo-white.png" alt="JK Branding (India) Private Limited" width="170" height="38" loading="lazy">
+        <p class="ftr__social">
           <a href="https://www.instagram.com/jk_branding_india/" rel="noopener">Instagram</a>
           <a href="https://www.facebook.com/jkbrandingindia/" rel="noopener">Facebook</a>
           <a href="https://www.linkedin.com/company/jk-branding-india-pvt-ltd/" rel="noopener">LinkedIn</a>
           <a href="https://www.youtube.com/@JK_Branding_india" rel="noopener">YouTube</a>
-        </div>
+        </p>
+        <p class="ftr__legal">&copy; <span data-year>2026</span> JK Branding (India) Pvt. Ltd.</p>
       </div>
     </div>
-    <ul class="footer__offices" data-offices></ul>
-    <p class="footer__legal">&copy; <span data-year></span> JK Branding (India) Pvt. Ltd. &middot; Homepage prototype by Wonder Media Solutions</p>
   </footer>
 
-  <a class="wa" href="https://wa.me/919104963161" rel="noopener"><span class="wa__dot" aria-hidden="true"></span>Chat on WhatsApp</a>
+  <dialog class="viewer" data-viewer aria-label="Stall design">
+    <button class="viewer__close" type="button" data-viewer-close aria-label="Close">Close</button>
+    <figure class="viewer__fig"><img data-viewer-img alt=""></figure>
+    <div class="viewer__info">
+      <h2 class="viewer__title" data-viewer-title></h2>
+      <p class="meta" data-viewer-meta></p>
+      <a class="link" href="contact.html">Ask about a stall like this <span class="arr" aria-hidden="true">&rarr;</span></a>
+    </div>
+  </dialog>
 
   <nav class="mbar" aria-label="Quick contact">
     <a href="tel:+919104963161">Call</a>
     <a href="https://wa.me/919104963161" rel="noopener">WhatsApp</a>
-    <a class="mbar__cta" href="#quote">Get a quote</a>
+    <a class="mbar__cta" href="contact.html">Start a project</a>
   </nav>
-
-  <dialog class="viewer" data-viewer aria-label="Stall details">
-    <button class="viewer__close" type="button" data-viewer-close aria-label="Close">&times;</button>
-    <figure class="viewer__fig"><img data-viewer-img alt=""></figure>
-    <div class="viewer__info">
-      <p class="spec" data-viewer-spec></p>
-      <h3 class="h3" data-viewer-title></h3>
-      <p class="note">3D design by JK Branding.</p>
-      <a class="btn btn--solid" href="#quote" data-viewer-quote>Ask for a similar stall</a>
-    </div>
-  </dialog>
 
   <script src="vendor/gsap.min.js"></script>
   <script src="vendor/ScrollTrigger.min.js"></script>
   <script src="vendor/SplitText.min.js"></script>
-  <script src="vendor/Flip.min.js"></script>
   <script src="vendor/lenis.min.js"></script>
   <script src="js/data.js"></script>
   <script src="js/app.js"></script>
