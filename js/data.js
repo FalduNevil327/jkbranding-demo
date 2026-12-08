@@ -99,7 +99,7 @@ window.JK = {
     { id: 'identity', title: 'Brand identity', line: 'Logos, stationery, visiting cards, packaging and labels.', proof: ['img/work/marvel.webp', 'img/work/radhika.webp'] },
     { id: 'print', title: 'Print', line: 'Brochures, catalogues, flyers, calendars and envelopes, designed and printed.', proof: ['img/work/shyamal-satva-hand.webp', 'img/work/orbit-brochure-2.webp'] },
     { id: 'digital', title: 'Social media and digital', line: 'Social posts and campaigns, websites, SEO and Google Ads.', proof: ['img/work/shyamal-posts.webp', 'img/projects/gokul-1.webp'] },
-    { id: 'outdoor', title: 'Hoardings and kiosks', line: 'Hoardings, building wraps, site kiosks and digital screens.', proof: ['img/work/shyamal-road.webp', 'img/work/wings-kiosk-2.webp'] },
+    { id: 'outdoor', title: 'Hoardings and kiosks', line: 'Hoardings, building wraps, site kiosks and digital screens.', proof: ['img/work/shyamal-wall.webp', 'img/work/wings-kiosk-2.webp'] },
     { id: 'media', title: 'Ads, photo and video', line: 'Newspaper, magazine, radio, TV and cinema ads, photography and video.', proof: ['img/work/atithi-news.webp', 'img/projects/krishna-ad.webp'] },
     { id: 'stalls', title: 'Exhibition stalls', line: 'Stall design, 3D views, fabrication and on-site build, at expos across India.', proof: ['img/stalls/senisto.webp', 'img/stalls/alfa.webp'] },
   ],
