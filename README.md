@@ -9,3 +9,7 @@ Open `index.html` in a browser, or view the live demo on GitHub Pages.
 ## Version 7 (new home page)
 
 The new home page is in `v7/` (live at `/v7/`). Only the home page is new so far; its menu links open the current inner pages, which keep the earlier style until they are redesigned.
+
+## Version 8 (shade card home page)
+
+A new home page, redesigned from scratch, is in `v8/` (live at `/v8/`). JK's clients form a shade card: each strip is one client in its own brand colour, pinned to one JK-orange rivet. Like v7, only the home page is new; the menu opens the current inner pages.
