@@ -5,3 +5,7 @@ A clickable website prototype for JK Branding (India) Pvt. Ltd., prepared by Won
 All work, names and figures come from jkbrandingindia.com. No stock or AI-generated images are used. The forms are not connected.
 
 Open `index.html` in a browser, or view the live demo on GitHub Pages.
+
+## Version 7 (new home page)
+
+The new home page is in `v7/` (live at `/v7/`). Only the home page is new so far; its menu links open the current inner pages, which keep the earlier style until they are redesigned.
