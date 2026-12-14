@@ -13,3 +13,7 @@ The new home page is in `v7/` (live at `/v7/`). Only the home page is new so far
 ## Version 8 (shade card home page)
 
 A new home page, redesigned from scratch, is in `v8/` (live at `/v8/`). JK's clients form a shade card: each strip is one client in its own brand colour, pinned to one JK-orange rivet. Like v7, only the home page is new; the menu opens the current inner pages.
+
+## Version 9 (three previews to choose from)
+
+Three "rich and full" home page directions, each showing the opening screen and one or two sections, built only from real JK work: `v9/a.html` (Showroom), `v9/b.html` (Expo hall) and `v9/c.html` (Magazine). The client picks one, and it then becomes the full home page.

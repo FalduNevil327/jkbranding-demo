@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JK Branding: preview C, Magazine</title><link rel="icon" href="img/favicon.png">
+<style>
+@font-face { font-family: 'Mona Sans'; src: url(fonts/mona-sans.woff2) format('woff2'); font-weight: 200 900; font-stretch: 75% 125%; font-display: swap; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 1.0625rem/1.6 'Mona Sans', system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, p, figure, blockquote { margin: 0; }
+:focus-visible { outline: 3px solid var(--focus, #E8681A); outline-offset: 3px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.wrap { width: 100%; max-width: 92rem; margin-inline: auto; padding-inline: var(--pad); }
+:root { --jk: #E8681A; --pad: clamp(1.25rem, 4vw, 3.5rem); --ease: cubic-bezier(.16,1,.3,1); }
+.note { font-size: .8125rem; line-height: 1.45; padding: .5rem var(--pad); background: var(--note-bg); color: var(--note-fg); text-align: center; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.1rem; padding: .75rem 1.5rem; border-radius: 999px; background: var(--jk); color: #1C1B19; border: 2px solid var(--jk); font: 700 1rem/1 'Mona Sans', sans-serif; text-decoration: none; white-space: nowrap; transition: background-color .2s, color .2s, border-color .2s, transform .2s var(--ease); }
+.btn:hover { background: #fff; border-color: #fff; color: #1C1B19; }
+.btn:active { transform: scale(.97); }
+.btn--line { background: transparent; border-color: currentColor; color: inherit; }
+.hdr { position: sticky; top: 0; z-index: 40; background: var(--hdr-bg); color: var(--hdr-fg); border-bottom: 1px solid var(--hdr-line); }
+.hdr__in { display: flex; align-items: center; gap: 2rem; min-height: 4.5rem; }
+.hdr__logo img { width: 140px; }
+.hdr nav { display: none; margin-left: auto; gap: 2rem; }
+.hdr nav a { text-decoration: none; font-weight: 550; padding-block: .5rem; }
+.hdr nav a:hover { text-decoration: underline; text-decoration-color: var(--jk); text-decoration-thickness: 2px; text-underline-offset: .4em; }
+.hdr .btn { margin-left: auto; min-height: 2.75rem; padding: .5rem 1.1rem; font-size: .9375rem; }
+@media (min-width: 1024px) { .hdr nav { display: flex; } .hdr .btn { margin-left: 0; } .hdr__logo img { width: 156px; } }
+.tag { font-size: .875rem; font-weight: 600; opacity: .8; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition-duration: 0s !important; scroll-behavior: auto !important; } }
+
+:root { --bg: #F6F4F0; --fg: #1C1B19; --note-bg: #1C1B19; --note-fg: #E9E6DF; --hdr-bg: #F6F4F0; --hdr-fg: #1C1B19; --hdr-line: #E2DED6; }
+.bento { display: grid; gap: .75rem; padding-block: .75rem 0; grid-template-columns: repeat(2, 1fr); }
+.tile { position: relative; overflow: hidden; border-radius: 1.5rem; background: #fff; }
+.tile > img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+.tile:hover > img { transform: scale(1.04); }
+.tile figcaption { position: absolute; left: .75rem; bottom: .75rem; padding: .35rem .75rem; border-radius: 999px; background: rgba(255,255,255,.92); font-size: .8125rem; font-weight: 650; }
+.t-head { grid-column: 1 / -1; padding: clamp(1.5rem, 3.5vw, 2.75rem); display: grid; align-content: space-between; gap: 1.5rem; background: #fff; }
+.t-head h1 { font: 850 clamp(2.5rem, 5.4vw, 5.4rem)/.94 'Mona Sans'; font-stretch: 122%; letter-spacing: -.035em; text-wrap: balance; }
+.t-head p { max-width: 44ch; color: #57544E; font-size: clamp(1.02rem, 1.25vw, 1.15rem); }
+.t-head .act { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+.t-head .btn:hover { background: #1C1B19; border-color: #1C1B19; color: #fff; }
+.t-head .btn--line { color: #1C1B19; border-color: #1C1B19; }
+.t-big { grid-column: 1 / -1; aspect-ratio: 16/10; }
+.t-rev { grid-column: 1 / -1; padding: 1.5rem; background: #1C1B19; color: #F4F1EC; display: grid; align-content: space-between; gap: 1rem; }
+.t-rev blockquote { font: 650 clamp(1.15rem, 1.6vw, 1.45rem)/1.3 'Mona Sans'; }
+.t-rev p { color: #BDB6AB; font-size: .875rem; }
+.t-rev b { display: block; color: var(--jk); font: 800 2.2rem/1 'Mona Sans'; font-stretch: 115%; }
+.t-num { padding: 1.25rem; background: var(--jk); display: grid; align-content: end; }
+.t-num b { font: 850 clamp(2rem, 3.6vw, 3.4rem)/1 'Mona Sans'; font-stretch: 118%; }
+.t-num span { font-size: .9375rem; font-weight: 600; }
+.t-sq { aspect-ratio: 1; }
+.marq { margin-top: .75rem; overflow: hidden; border-block: 2px solid #1C1B19; }
+.marq ul { display: flex; gap: 2.5rem; width: max-content; padding-block: 1rem; animation: mv 40s linear infinite; font: 800 clamp(1.1rem, 2vw, 1.6rem)/1 'Mona Sans'; font-stretch: 115%; white-space: nowrap; }
+.marq li::after { content: ''; display: inline-block; width: .6rem; height: .6rem; margin-left: 2.5rem; border-radius: 50%; background: var(--jk); vertical-align: middle; }
+@keyframes mv { to { transform: translateX(-50%); } }
+.sec { padding-block: clamp(4rem, 9vw, 7rem); }
+.h2 { font: 800 clamp(2rem, 4.4vw, 3.8rem)/1 'Mona Sans'; font-stretch: 116%; letter-spacing: -.025em; }
+.tabs { display: flex; gap: .5rem; overflow-x: auto; margin-top: 2rem; padding-bottom: .25rem; scrollbar-width: none; }
+.tabs button { flex: none; min-height: 2.9rem; padding: .5rem 1.2rem; border: 2px solid #1C1B19; border-radius: 999px; background: transparent; color: #1C1B19; font: 650 .9375rem/1 'Mona Sans'; cursor: pointer; }
+.tabs button[aria-selected=true] { background: #1C1B19; color: #fff; }
+.pane { display: grid; gap: 1.5rem; margin-top: 2rem; }
+.pane[hidden] { display: none; }
+.pane__txt { display: grid; gap: 1rem; justify-items: start; align-content: start; }
+.pane__txt h3 { font: 800 clamp(1.6rem, 2.6vw, 2.3rem)/1.05 'Mona Sans'; font-stretch: 114%; }
+.pane__txt p { color: #57544E; max-width: 40ch; }
+.pane__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
+.pane__grid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 1rem; }
+.pane__grid figcaption { margin-top: .45rem; font-size: .875rem; color: #57544E; line-height: 1.35; }
+.pane__grid b { color: #1C1B19; }
+@media (min-width: 1024px) {
+  .bento { grid-template-columns: repeat(12, 1fr); grid-template-rows: repeat(2, calc((100svh - 6.5rem - 4.6rem - 2.25rem) / 2)); min-height: 34rem; }
+  .t-head { grid-column: 1 / 6; grid-row: 1 / 3; }
+  .t-big { grid-column: 6 / 10; grid-row: 1; aspect-ratio: auto; }
+  .t-a { grid-column: 10 / 13; grid-row: 1; aspect-ratio: auto; }
+  .t-b { grid-column: 6 / 8; grid-row: 2; aspect-ratio: auto; }
+  .t-num { grid-column: 8 / 10; grid-row: 2; }
+  .t-rev { grid-column: 10 / 13; grid-row: 2; }
+  .pane { grid-template-columns: 4fr 8fr; gap: 3rem; }
+  .pane__grid { grid-template-columns: repeat(3, 1fr); }
+}
+</style></head>
+<body id="top">
+<p class="note">Design preview C of 3 for JK Branding by Wonder Media Solutions. All work shown is real JK work from jkbrandingindia.com.</p>
+<header class="hdr"><div class="wrap hdr__in">
+  <a class="hdr__logo" href="#top" aria-label="JK Branding, home"><img src="img/logo-ink.png" alt="JK Branding (India) Private Limited" width="300" height="70"></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="#contact">Start a project</a>
+</div></header>
+<main>
+<section class="wrap" aria-labelledby="h">
+  <div class="bento">
+    <div class="tile t-head">
+      <h1 id="h">Everything your brand needs, made by one team.</h1>
+      <div><p>Logos, brochures, hoardings, social posts and exhibition stalls for builders and manufacturers, from our offices in Rajkot, Ahmedabad, Jamnagar and Delhi.</p>
+      <p class="act"><a class="btn" href="#contact">Start a project</a><a class="btn btn--line" href="#work">See the work</a></p></div>
+    </div>
+    <figure class="tile t-big"><img src="img/stalls/alfa.webp" alt="Alfa Foundry: Exhibition stall, IFFE Expo 2025, Rajkot, 150 m²" width="1400" height="865"><figcaption>Alfa Foundry stall, 150 m²</figcaption></figure>
+    <figure class="tile t-a t-sq"><img src="img/work/shyamal-wrap.webp" alt="Shyamal Group: Building hoarding for shops and offices" width="933" height="1400"><figcaption>Shyamal Group hoarding</figcaption></figure>
+    <figure class="tile t-b t-sq"><img src="img/work/shyamal-posts.webp" alt="Shyamal Group: Instagram posts for Satva and Shashwat" width="1400" height="1062"><figcaption>Social posts</figcaption></figure>
+    <div class="tile t-num"><b>30+</b><span>expos in 13 cities</span></div>
+    <div class="tile t-rev"><b>Excellent</b><blockquote>&ldquo;High-quality stall design and timely installation.&rdquo;</blockquote><p>Hitesh Sagpariya, on Google. Rated Excellent from 289 reviews.</p></div>
+  </div>
+  <div class="marq" aria-hidden="true"><ul><li>Exhibition stalls</li><li>Hoardings</li><li>Brochures</li><li>Logos</li><li>Social media</li><li>Site kiosks</li><li>Newspaper ads</li><li>Stationery</li><li>Exhibition stalls</li><li>Hoardings</li><li>Brochures</li><li>Logos</li><li>Social media</li><li>Site kiosks</li><li>Newspaper ads</li><li>Stationery</li></ul></div>
+</section>
+<section class="sec wrap" id="services" aria-labelledby="svc-h">
+  <h2 class="h2" id="svc-h">What we make</h2>
+  <div class="tabs" role="tablist" aria-label="Services"><button type="button" role="tab" id="t-stalls" aria-controls="p-stalls" aria-selected="true">Exhibition stalls</button><button type="button" role="tab" id="t-realestate" aria-controls="p-realestate" aria-selected="false" tabindex=-1>Real estate launches</button><button type="button" role="tab" id="t-print" aria-controls="p-print" aria-selected="false" tabindex=-1>Brochures and print</button><button type="button" role="tab" id="t-social" aria-controls="p-social" aria-selected="false" tabindex=-1>Social media</button><button type="button" role="tab" id="t-identity" aria-controls="p-identity" aria-selected="false" tabindex=-1>Logos and identity</button></div>
+  <div class="pane" role="tabpanel" id="p-stalls" aria-labelledby="t-stalls"><div class="pane__txt"><h3>Exhibition stalls</h3><p>We design the stall, show it to you in 3D, build it and install it at the venue. 30+ expos in 13 cities, from 18 to 150 m².</p><a class="btn" href="#contact">Ask for a stall design</a></div><ul class="pane__grid"><li><figure><img src="img/stalls/alfa.webp" alt="Alfa Foundry: Exhibition stall, IFFE Expo 2025, Rajkot, 150 m²" width="1400" height="865" loading=lazy><figcaption><b>Alfa Foundry</b> Exhibition stall, IFFE Expo 2025, Rajkot, 150 m²</figcaption></figure></li><li><figure><img src="img/stalls/senisto-1.webp" alt="Senisto: Exhibition stall, Vibrant Buildcon 2025, 84 m²" width="1600" height="816" loading=lazy><figcaption><b>Senisto</b> Exhibition stall, Vibrant Buildcon 2025, 84 m²</figcaption></figure></li><li><figure><img src="img/stalls/sunbond-versil.webp" alt="Sunbond &amp; Versil: Exhibition stall, RIE Expo 2026, Greater Noida, 132 m²" width="1400" height="834" loading=lazy><figcaption><b>Sunbond &amp; Versil</b> Exhibition stall, RIE Expo 2026, Greater Noida, 132 m²</figcaption></figure></li><li><figure><img src="img/stalls/plasma.webp" alt="Plasma Induction: Exhibition stall, IFFE Expo 2025, Rajkot, 110 m²" width="1400" height="528" loading=lazy><figcaption><b>Plasma Induction</b> Exhibition stall, IFFE Expo 2025, Rajkot, 110 m²</figcaption></figure></li><li><figure><img src="img/stalls/intoai.webp" alt="Into AI: Exhibition stall, BVM Expo 2026, Delhi, 60 m²" width="1400" height="757" loading=lazy><figcaption><b>Into AI</b> Exhibition stall, BVM Expo 2026, Delhi, 60 m²</figcaption></figure></li><li><figure><img src="img/stalls/navitas-ecamex.webp" alt="Navitas Solar: Exhibition stall, Ecamex 2026, Mumbai, 45 m²" width="1400" height="802" loading=lazy><figcaption><b>Navitas Solar</b> Exhibition stall, Ecamex 2026, Mumbai, 45 m²</figcaption></figure></li></ul></div><div class="pane" role="tabpanel" id="p-realestate" aria-labelledby="t-realestate" hidden><div class="pane__txt"><h3>Real estate launches</h3><p>Everything a new project needs to sell: hoardings, site kiosks, flyers and launch campaigns.</p><a class="btn" href="#contact">Plan your launch</a></div><ul class="pane__grid"><li><figure><img src="img/work/shyamal-billboard.webp" alt="Shyamal Group: Highway hoarding" width="1400" height="889" loading=lazy><figcaption><b>Shyamal Group</b> Highway hoarding</figcaption></figure></li><li><figure><img src="img/work/shyamal-wrap.webp" alt="Shyamal Group: Building hoarding for shops and offices" width="933" height="1400" loading=lazy><figcaption><b>Shyamal Group</b> Building hoarding for shops and offices</figcaption></figure></li><li><figure><img src="img/projects/orbit-hoarding.webp" alt="Orbit Seven: Hoarding, premium shops and offices" width="1100" height="703" loading=lazy><figcaption><b>Orbit Seven</b> Hoarding, premium shops and offices</figcaption></figure></li><li><figure><img src="img/work/wings-kiosk-2.webp" alt="Wings Group: Kiosk and digital screen" width="934" height="1400" loading=lazy><figcaption><b>Wings Group</b> Kiosk and digital screen</figcaption></figure></li><li><figure><img src="img/work/swastik.webp" alt="Swastik Industrial Park: Hoarding" width="934" height="1400" loading=lazy><figcaption><b>Swastik Industrial Park</b> Hoarding</figcaption></figure></li><li><figure><img src="img/work/shyamal-shashwat.webp" alt="Shyamal Shashwat: Hoarding" width="1400" height="970" loading=lazy><figcaption><b>Shyamal Shashwat</b> Hoarding</figcaption></figure></li></ul></div><div class="pane" role="tabpanel" id="p-print" aria-labelledby="t-print" hidden><div class="pane__txt"><h3>Brochures and print</h3><p>Brochures, stationery and newspaper ads, written and designed in Gujarati and English.</p><a class="btn" href="#contact">Get a brochure made</a></div><ul class="pane__grid"><li><figure><img src="img/work/shyamal-satva-hand.webp" alt="Shyamal Satva: Brochure cover" width="933" height="1400" loading=lazy><figcaption><b>Shyamal Satva</b> Brochure cover</figcaption></figure></li><li><figure><img src="img/projects/atithi-stationery.webp" alt="Atithi Heights: Letterhead, envelope and visiting cards" width="1100" height="703" loading=lazy><figcaption><b>Atithi Heights</b> Letterhead, envelope and visiting cards</figcaption></figure></li><li><figure><img src="img/work/atithi-news.webp" alt="Atithi Heights: Newspaper advertisement" width="934" height="1400" loading=lazy><figcaption><b>Atithi Heights</b> Newspaper advertisement</figcaption></figure></li><li><figure><img src="img/work/orbit-brochure-2.webp" alt="Orbit Seven: Brochure: cover, spreads and floor plans" width="1400" height="851" loading=lazy><figcaption><b>Orbit Seven</b> Brochure: cover, spreads and floor plans</figcaption></figure></li><li><figure><img src="img/work/avadh.webp" alt="Avadh Industrial Park: Stationery and print" width="1400" height="895" loading=lazy><figcaption><b>Avadh Industrial Park</b> Stationery and print</figcaption></figure></li><li><figure><img src="img/work/shyamal-brochures.webp" alt="Shyamal Industrial Park: Brochure" width="933" height="1400" loading=lazy><figcaption><b>Shyamal Industrial Park</b> Brochure</figcaption></figure></li></ul></div><div class="pane" role="tabpanel" id="p-social" aria-labelledby="t-social" hidden><div class="pane__txt"><h3>Social media</h3><p>Launch posts, stories and monthly content that match the rest of your brand.</p><a class="btn" href="#contact">Talk about social media</a></div><ul class="pane__grid"><li><figure><img src="img/work/shyamal-posts.webp" alt="Shyamal Group: Instagram posts for Satva and Shashwat" width="1400" height="1062" loading=lazy><figcaption><b>Shyamal Group</b> Instagram posts for Satva and Shashwat</figcaption></figure></li><li><figure><img src="img/work/shyamal-phones.webp" alt="Shyamal Group: Stories for four projects" width="1400" height="791" loading=lazy><figcaption><b>Shyamal Group</b> Stories for four projects</figcaption></figure></li><li><figure><img src="img/work/shyamal-post.webp" alt="Shyamal Satva: Launch post" width="845" height="1091" loading=lazy><figcaption><b>Shyamal Satva</b> Launch post</figcaption></figure></li><li><figure><img src="img/projects/gokul-1.webp" alt="Gokul Haridwar Hills: Launch post for social media" width="1100" height="1100" loading=lazy><figcaption><b>Gokul Haridwar Hills</b> Launch post for social media</figcaption></figure></li></ul></div><div class="pane" role="tabpanel" id="p-identity" aria-labelledby="t-identity" hidden><div class="pane__txt"><h3>Logos and identity</h3><p>A logo, colours and stationery that the rest of your brand can grow from.</p><a class="btn" href="#contact">Start with a logo</a></div><ul class="pane__grid"><li><figure><img src="img/work/pusti.webp" alt="Pusti Hills: Logo" width="1400" height="1050" loading=lazy><figcaption><b>Pusti Hills</b> Logo</figcaption></figure></li><li><figure><img src="img/work/marvel.webp" alt="Marvel Plus: Logo and identity" width="1400" height="1400" loading=lazy><figcaption><b>Marvel Plus</b> Logo and identity</figcaption></figure></li><li><figure><img src="img/work/rakshitam.webp" alt="Rakshitam Ecofibre: Logo and identity" width="1080" height="1080" loading=lazy><figcaption><b>Rakshitam Ecofibre</b> Logo and identity</figcaption></figure></li><li><figure><img src="img/work/radhika.webp" alt="Radhika Industrial Park: Visiting cards" width="1400" height="1050" loading=lazy><figcaption><b>Radhika Industrial Park</b> Visiting cards</figcaption></figure></li><li><figure><img src="img/work/park-logo.webp" alt="The Park: Rebrand, brochure, launch posters" width="1400" height="1050" loading=lazy><figcaption><b>The Park</b> Rebrand, brochure, launch posters</figcaption></figure></li></ul></div>
+</section></main>
+<script>
+(function(){
+  var ts=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t){ ts.forEach(function(x){ var on=x===t; x.setAttribute('aria-selected',String(on)); x.tabIndex=on?0:-1; document.getElementById(x.getAttribute('aria-controls')).hidden=!on; }); }
+  ts.forEach(function(t,i){ t.addEventListener('click',function(){sel(t);}); t.addEventListener('keydown',function(e){ var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(!d)return; var n=ts[(i+d+ts.length)%ts.length]; sel(n); n.focus(); }); });
+})();
+</script>
+</body></html>
