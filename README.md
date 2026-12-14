@@ -17,3 +17,7 @@ A new home page, redesigned from scratch, is in `v8/` (live at `/v8/`). JK's cli
 ## Version 9 (three previews to choose from)
 
 Three "rich and full" home page directions, each showing the opening screen and one or two sections, built only from real JK work: `v9/a.html` (Showroom), `v9/b.html` (Expo hall) and `v9/c.html` (Magazine). The client picks one, and it then becomes the full home page.
+
+## Version 10 (home page combining previews B and C)
+
+A full home page in `v10/` (live at `/v10/`) that mixes the two previews the client liked: B's dark expo hall with moving real work, set inside C's tile grid, and C's service tabs, each with a viewer of real pieces. The menu jumps to sections on this page.
