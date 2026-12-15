@@ -96,7 +96,7 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
 
 /* ticker */
 .tick { overflow: hidden; background: var(--jk); color: var(--ink); }
-.tick ul { display: flex; width: max-content; padding-block: 1rem; animation: side 45s linear infinite; font: 800 clamp(1.1rem, 2vw, 1.55rem)/1.1 'Mona Sans'; font-stretch: 116%; white-space: nowrap; }
+.tick ul { display: flex; width: max-content; padding-block: 1rem; animation: side 100s linear infinite reverse; font: 800 clamp(1.1rem, 2vw, 1.55rem)/1.1 'Mona Sans'; font-stretch: 116%; white-space: nowrap; }
 .tick li { padding-right: 2.25rem; }
 .tick li::after { content: ''; display: inline-block; width: .55rem; height: .55rem; margin-left: 2.25rem; border-radius: 50%; background: var(--ink); vertical-align: middle; }
 @keyframes side { to { transform: translateX(-50%); } }
@@ -190,10 +190,10 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
 @media (min-width: 1100px) { .ftr__offices { grid-template-columns: repeat(4, 1fr); } }
 
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition-duration: 0s !important; scroll-behavior: auto !important; }
-  .t-col { overflow-y: auto; } .pause { display: none; }
-  .tick ul { flex-wrap: wrap; width: auto; padding-inline: var(--pad); row-gap: .25rem; }
-  .tick ul li:nth-child(n+11) { display: none; }
+  /* the slow strip and photo columns keep moving (Pause button stops them); everything else is still */
+  *:not(.mv, .tick__l), *::before, *::after { animation: none !important; }
+  *, *::before, *::after { transition-duration: 0s !important; scroll-behavior: auto !important; }
+  .mv { animation-duration: 80s; } .mv--dn { animation-duration: 95s; }
 }
 
 /* stall sizer */
@@ -276,7 +276,7 @@ h1, h2, h3, p, figure, blockquote, dl, dd { margin: 0; }
     </div>
   </div>
 </section>
-<div class="tick" aria-hidden="true"><ul><li>Exhibition stalls</li><li>Hoardings</li><li>Brochures</li><li>Logos</li><li>Social media</li><li>Site kiosks</li><li>Newspaper ads</li><li>Stationery</li><li>3D stall views</li><li>Installation</li><li>Exhibition stalls</li><li>Hoardings</li><li>Brochures</li><li>Logos</li><li>Social media</li><li>Site kiosks</li><li>Newspaper ads</li><li>Stationery</li><li>3D stall views</li><li>Installation</li></ul></div>
+<div class="tick" aria-hidden="true"><ul class="tick__l"><li>Exhibition stalls</li><li>Hoardings</li><li>Brochures</li><li>Logos</li><li>Social media</li><li>Site kiosks</li><li>Newspaper ads</li><li>Stationery</li><li>3D stall views</li><li>Installation</li><li>Exhibition stalls</li><li>Hoardings</li><li>Brochures</li><li>Logos</li><li>Social media</li><li>Site kiosks</li><li>Newspaper ads</li><li>Stationery</li><li>3D stall views</li><li>Installation</li><li>Exhibition stalls</li><li>Hoardings</li><li>Brochures</li><li>Logos</li><li>Social media</li><li>Site kiosks</li><li>Newspaper ads</li><li>Stationery</li><li>3D stall views</li><li>Installation</li><li>Exhibition stalls</li><li>Hoardings</li><li>Brochures</li><li>Logos</li><li>Social media</li><li>Site kiosks</li><li>Newspaper ads</li><li>Stationery</li><li>3D stall views</li><li>Installation</li></ul></div>
 
 <section class="light" id="work" aria-labelledby="svc-h"><div class="wrap sec" id="services">
   <div class="sec__top"><h2 class="h2" id="svc-h">What we make</h2><p>34 real projects in five kinds of work. Pick one, then pick a piece to see it large.</p></div>
