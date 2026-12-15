@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "title": "Design System: JK Branding",
+  "extensions": {
+    "colorMeta": {
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#1C1B19", "tonalRamp": ["#272725", "#46443F", "#646059", "#817D73", "#9F9B93", "#BCB9B4", "#D9D7D4", "#F3F2F2"] },
+      "ink-soft": { "role": "neutral", "displayName": "Ink Soft", "canonical": "#4E4C47", "tonalRamp": ["#272725", "#45443F", "#63605A", "#807D75", "#9E9B94", "#BBB9B4", "#D8D7D4", "#F3F2F2"] },
+      "board-white": { "role": "neutral", "displayName": "Board White", "canonical": "#FFFFFF", "tonalRamp": ["#262626", "#424242", "#5E5E5E", "#7A7A7A", "#999999", "#B8B8B8", "#D6D6D6", "#F2F2F2"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "#DEDDD9", "tonalRamp": ["#282725", "#47453E", "#656258", "#838072", "#A09D92", "#BDBBB3", "#D9D8D3", "#F3F3F2"] },
+      "jk-orange": { "role": "primary", "displayName": "JK Orange", "canonical": "#E8681A", "tonalRamp": ["#372215", "#78350C", "#AB4C11", "#DE6216", "#EC8546", "#F2A97D", "#F8CEB5", "#F8F1ED"] },
+      "ink-rule": { "role": "neutral", "displayName": "Ink Rule", "canonical": "#47453F", "tonalRamp": ["#282725", "#46443E", "#646159", "#827E73", "#9F9C93", "#BCBAB3", "#D9D7D4", "#F3F2F2"] },
+      "ink-muted": { "role": "neutral", "displayName": "Ink Muted", "canonical": "#BDBAB2", "tonalRamp": ["#282725", "#47453D", "#666257", "#847F71", "#A19D91", "#BDBAB2", "#D9D8D3", "#F3F2F2"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "First-viewport headline only, max 11ch." },
+      "case-title": { "displayName": "Case Title", "purpose": "Client name on its colour panel; the widest setting." },
+      "headline": { "displayName": "Headline", "purpose": "Section heads; proof and footer heads run it at 850 and width 122%." },
+      "title": { "displayName": "Title", "purpose": "Door heads." },
+      "lead": { "displayName": "Lead", "purpose": "Offer line and case descriptions, 38 to 40ch." },
+      "body": { "displayName": "Body", "purpose": "Running text." },
+      "label": { "displayName": "Label", "purpose": "Work captions, table heads, spec terms, case who-lines." },
+      "blade-name": { "displayName": "Blade Name", "purpose": "Client name set vertically along a blade, read from the rivet outward." },
+      "button": { "displayName": "Button", "purpose": "All pill buttons." }
+    },
+    "shadows": [
+      { "name": "rivet-ring", "value": "0 0 0 4px #1C1B19", "purpose": "Ink ring around the fan's JK-orange rivet." },
+      { "name": "door-rivet-ring", "value": "0 0 0 3px currentColor", "purpose": "Ring around the rivet dot on each door." },
+      { "name": "outline-blade", "value": "inset 0 0 0 2px #1C1B19", "purpose": "Outlines the white expo door and the active case-index entry." }
+    ],
+    "motion": [
+      { "name": "ease-house", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "All CSS transitions (buttons 0.2s, blade lift 0.35s, index swatch 0.3s)." },
+      { "name": "blade-lift", "value": "translateY(-0.9rem) over 0.35s", "purpose": "Hover and focus on a fan blade." },
+      { "name": "button-press", "value": "scale(0.97)", "purpose": "Active state on buttons." },
+      { "name": "fan-open", "value": "from 68deg to each blade's angle, 1.4s expo.out, 0.05s stagger from the back, 0.15s delay", "purpose": "The one load moment: the deck fans out from behind the JK blade." },
+      { "name": "copy-in", "value": "opacity 0 and y 18px, 0.9s expo.out, 0.06s stagger, 0.35s delay", "purpose": "First-viewport copy arriving with the fan." },
+      { "name": "case-swing", "value": "rotation -95deg to 0, power2.inOut, 0.7 of each scroll step, scrub 0.6, origin -6rem 120%", "purpose": "Desktop pinned cases: each client swings in over the last." },
+      { "name": "reduced-motion", "value": "transition-duration 0s; GSAP motion skipped", "purpose": "Fan renders open, cases render stacked." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "pin", "value": "1024px wide and 640px tall, motion allowed" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call to action: JK orange pill with ink text.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Start a project</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.1rem; padding: .75rem 1.5rem; border-radius: 999px; background: #E8681A; color: #1C1B19; border: 2px solid #E8681A; font: 700 1rem/1 'Mona Sans', system-ui, sans-serif; font-stretch: 105%; text-decoration: none; white-space: nowrap; transition: background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1), border-color .2s cubic-bezier(.16,1,.3,1), transform .2s cubic-bezier(.16,1,.3,1); } .ds-btn:hover { background: #1C1B19; border-color: #1C1B19; color: #FFFFFF; } .ds-btn:focus-visible { outline: 3px solid #1C1B19; outline-offset: 3px; } .ds-btn:active { transform: scale(.97); }"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary action on white: ink-outlined pill.",
+      "html": "<a class=\"ds-btn-line\" href=\"#\">See the work</a>",
+      "css": ".ds-btn-line { display: inline-flex; align-items: center; justify-content: center; min-height: 3.1rem; padding: .75rem 1.5rem; border-radius: 999px; background: transparent; color: #1C1B19; border: 2px solid #1C1B19; font: 700 1rem/1 'Mona Sans', system-ui, sans-serif; font-stretch: 105%; text-decoration: none; transition: background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1), transform .2s cubic-bezier(.16,1,.3,1); } .ds-btn-line:hover { background: #1C1B19; color: #FFFFFF; } .ds-btn-line:focus-visible { outline: 3px solid #1C1B19; outline-offset: 3px; } .ds-btn-line:active { transform: scale(.97); }"
+    },
+    {
+      "name": "Ink Button",
+      "kind": "button",
+      "refersTo": "button-ink",
+      "description": "Call to action on orange or white doors: ink pill with white text.",
+      "html": "<a class=\"ds-btn-ink\" href=\"#\">Ask for a stall design</a>",
+      "css": ".ds-btn-ink { display: inline-flex; align-items: center; justify-content: center; min-height: 3.1rem; padding: .75rem 1.5rem; border-radius: 999px; background: #1C1B19; color: #FFFFFF; border: 2px solid #1C1B19; font: 700 1rem/1 'Mona Sans', system-ui, sans-serif; font-stretch: 105%; text-decoration: none; transition: background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1), transform .2s cubic-bezier(.16,1,.3,1); } .ds-btn-ink:hover { background: #FFFFFF; border-color: #FFFFFF; color: #1C1B19; } .ds-btn-ink:focus-visible { outline: 3px solid #1C1B19; outline-offset: 3px; } .ds-btn-ink:active { transform: scale(.97); }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "label",
+      "description": "Underlined link with a JK-orange underline that thickens on hover.",
+      "html": "<a class=\"ds-link\" href=\"#\">All 21 stalls</a>",
+      "css": ".ds-link { display: inline-block; padding-block: .6rem; color: #1C1B19; font: 650 1.0625rem/1.6 'Mona Sans', system-ui, sans-serif; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .32em; text-decoration-color: #E8681A; } .ds-link:hover { text-decoration-thickness: 4px; } .ds-link:focus-visible { outline: 3px solid #1C1B19; outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Blade",
+      "kind": "custom",
+      "refersTo": "blade",
+      "description": "Signature: a pill-ended strip in a client's colour with a square chip window and its name read from the rivet outward.",
+      "html": "<div class=\"ds-fan\"><a class=\"ds-blade\" href=\"#\" style=\"--c:#1C6FB0\"><span class=\"ds-blade__chip\"></span><span class=\"ds-blade__n\">Orbit Seven</span></a><span class=\"ds-rivet\"></span></div>",
+      "css": ".ds-fan { position: relative; width: 6rem; height: 22rem; padding: 0 1rem; } .ds-blade { position: relative; display: block; width: 4rem; height: 20rem; border-radius: 999px; background: var(--c); color: #FFFFFF; text-decoration: none; transition: transform .35s cubic-bezier(.16,1,.3,1); } .ds-blade:hover, .ds-blade:focus-visible { transform: translateY(-.9rem); } .ds-blade:focus-visible { outline: 3px solid #1C1B19; outline-offset: 2px; } .ds-blade__chip { position: absolute; left: 50%; top: .8rem; width: 3.2rem; aspect-ratio: 1; transform: translateX(-50%); border-radius: .3rem; border: 3px solid #FFFFFF; background: #DEDDD9; } .ds-blade__n { position: absolute; left: 50%; top: 4.8rem; writing-mode: vertical-rl; transform: translateX(-50%) rotate(180deg); font: 700 .95rem/1 'Mona Sans', system-ui, sans-serif; font-stretch: 108%; white-space: nowrap; } .ds-rivet { position: absolute; left: 3rem; top: 18.2rem; width: 1.76rem; aspect-ratio: 1; border-radius: 50%; transform: translateX(-50%); background: #E8681A; box-shadow: 0 0 0 4px #1C1B19; }"
+    },
+    {
+      "name": "Case Panel",
+      "kind": "card",
+      "refersTo": "case-panel",
+      "description": "Full-width panel in a client's flat colour with framed real work.",
+      "html": "<article class=\"ds-case\" style=\"--c:#26337F;--t:#FFFFFF;--t2:#D5D9F0\"><h3 class=\"ds-case__h\">Alfa Foundry</h3><p class=\"ds-case__who\">Exhibition stall, IFFE Expo, Rajkot, 2025</p><p class=\"ds-case__what\">A 150 m&sup2; stall, our largest.</p><a class=\"ds-case__link\" href=\"#\">See all our stalls</a><div class=\"ds-case__frame\"></div></article>",
+      "css": ".ds-case { background: var(--c); color: var(--t); padding: clamp(2.5rem, 8vw, 4rem) clamp(1.25rem, 4vw, 3.5rem); border-radius: 2.25rem 2.25rem 0 0; font: 400 1.0625rem/1.6 'Mona Sans', system-ui, sans-serif; } .ds-case__h { margin: 0; font: 850 clamp(2.4rem, 9vw, 6rem)/.95 'Mona Sans', system-ui, sans-serif; font-stretch: 125%; letter-spacing: -.035em; } .ds-case__who { margin: .9rem 0 0; font-weight: 650; color: var(--t2); } .ds-case__what { margin: .9rem 0 0; max-width: 38ch; font-size: clamp(1.0625rem, 1.5vw, 1.25rem); } .ds-case__link { display: inline-block; margin-top: 1rem; padding-block: .6rem; color: inherit; font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .32em; } .ds-case__link:focus-visible { outline: 3px solid var(--t); outline-offset: 3px; } .ds-case__frame { margin-top: 2rem; width: 16rem; height: 11rem; border: 6px solid #FFFFFF; border-radius: 1.5rem; background: #DEDDD9; }"
+    },
+    {
+      "name": "Door",
+      "kind": "card",
+      "refersTo": "door-launch",
+      "description": "A buyer door: ink blade (launch) or ink-outlined white blade (expo), each with a JK-orange rivet dot.",
+      "html": "<div class=\"ds-door\"><h3 class=\"ds-door__h\">Launching a project</h3><p>From the logo to the hoarding on site, one team makes the whole launch.</p></div><div class=\"ds-door ds-door--expo\"><h3 class=\"ds-door__h\">Exhibiting at an expo</h3><p>We design the stall, show it in 3D, build it and install it.</p></div>",
+      "css": ".ds-door { position: relative; display: grid; gap: 1rem; margin-top: 1.5rem; padding: clamp(3.25rem, 6vw, 4rem) clamp(1.25rem, 4vw, 3.5rem) clamp(2rem, 4vw, 3rem); border-radius: 2.25rem; background: #1C1B19; color: #FFFFFF; font: 400 1.0625rem/1.6 'Mona Sans', system-ui, sans-serif; } .ds-door::before { content: ''; position: absolute; left: clamp(1.25rem, 4vw, 3.5rem); top: 1rem; width: .9rem; aspect-ratio: 1; border-radius: 50%; background: #E8681A; box-shadow: 0 0 0 3px currentColor; } .ds-door--expo { background: #FFFFFF; color: #1C1B19; box-shadow: inset 0 0 0 2px #1C1B19; } .ds-door--expo p { color: #4E4C47; } .ds-door__h { margin: 0; font: 800 clamp(1.6rem, 3vw, 2.4rem)/1.05 'Mona Sans', system-ui, sans-serif; font-stretch: 115%; letter-spacing: -.02em; } .ds-door p { margin: 0; max-width: 40ch; }"
+    },
+    {
+      "name": "Spec Side",
+      "kind": "custom",
+      "refersTo": "spec-side",
+      "description": "Proof printed like the back of a shade card: a definition list on ink.",
+      "html": "<section class=\"ds-spec\"><dl><div><dt>Rated</dt><dd><b>Excellent</b> on Google, from 289 reviews</dd></div><div><dt>In branding</dt><dd><b>17+ years</b>, started in Rajkot</dd></div></dl></section>",
+      "css": ".ds-spec { background: #1C1B19; color: #FFFFFF; padding: 3rem clamp(1.25rem, 4vw, 3.5rem); border-radius: 2.25rem 2.25rem 0 0; font: 400 1.0625rem/1.6 'Mona Sans', system-ui, sans-serif; } .ds-spec dl { margin: 0; border-top: 2px solid #FFFFFF; } .ds-spec dl > div { display: grid; gap: .35rem; padding-block: 1.1rem; border-bottom: 1px solid #47453F; } .ds-spec dt { font-size: .875rem; font-weight: 600; color: #BDBAB2; } .ds-spec dd { margin: 0; font-size: clamp(1.0625rem, 1.4vw, 1.25rem); } .ds-spec dd b { font-weight: 800; font-stretch: 112%; }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "button-primary",
+      "description": "Sticky white header with hairline rule, inline links underlining in orange, small primary button.",
+      "html": "<header class=\"ds-hdr\"><strong class=\"ds-hdr__logo\">JK Branding</strong><nav class=\"ds-hdr__nav\"><a href=\"#\">Work</a><a href=\"#\">Services</a><a href=\"#\">About</a><a href=\"#\">Contact</a></nav><a class=\"ds-hdr__cta\" href=\"#\">Start a project</a></header>",
+      "css": ".ds-hdr { display: flex; align-items: center; gap: 2rem; min-height: 4.25rem; padding-inline: clamp(1.25rem, 4vw, 3.5rem); background: #FFFFFF; border-bottom: 1px solid #DEDDD9; font: 550 1rem/1.6 'Mona Sans', system-ui, sans-serif; color: #1C1B19; } .ds-hdr__logo { font-weight: 800; font-stretch: 115%; } .ds-hdr__nav { display: flex; gap: 2rem; margin-left: auto; } .ds-hdr__nav a { padding-block: .5rem; color: inherit; text-decoration: none; } .ds-hdr__nav a:hover { text-decoration: underline; text-decoration-color: #E8681A; text-decoration-thickness: 2px; text-underline-offset: .4em; } .ds-hdr__nav a:focus-visible, .ds-hdr__cta:focus-visible { outline: 3px solid #1C1B19; outline-offset: 3px; border-radius: 4px; } .ds-hdr__cta { display: inline-flex; align-items: center; min-height: 2.6rem; padding: .5rem 1.1rem; border-radius: 999px; background: #E8681A; border: 2px solid #E8681A; color: #1C1B19; font: 700 .9375rem/1 'Mona Sans', system-ui, sans-serif; text-decoration: none; transition: background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1); } .ds-hdr__cta:hover { background: #1C1B19; border-color: #1C1B19; color: #FFFFFF; } .ds-hdr__cta:active { transform: scale(.97); }"
+    },
+    {
+      "name": "Phone Contact Bar",
+      "kind": "nav",
+      "refersTo": "contact-bar",
+      "description": "Fixed bottom bar below 1024px: Call, WhatsApp, and an orange Start a project cell.",
+      "html": "<nav class=\"ds-mbar\"><a href=\"#\">Call</a><a href=\"#\">WhatsApp</a><a class=\"ds-mbar__cta\" href=\"#\">Start a project</a></nav>",
+      "css": ".ds-mbar { display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 1px; background: #DEDDD9; border-top: 1px solid #DEDDD9; font: 700 1.0625rem/1.6 'Mona Sans', system-ui, sans-serif; } .ds-mbar a { display: grid; place-items: center; min-height: 3.5rem; background: #FFFFFF; color: #1C1B19; text-decoration: none; } .ds-mbar a:hover { text-decoration: underline; text-decoration-color: #E8681A; } .ds-mbar a:focus-visible { outline: 3px solid #1C1B19; outline-offset: -3px; } .ds-mbar a:active { background: #DEDDD9; } .ds-mbar .ds-mbar__cta { background: #E8681A; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Shade Card",
+    "overview": "JK's work is a paint shade card. Every client is a blade in its own brand colour, sampled flat from their real work and pinned to one JK-orange rivet. The page refuses the agency default of a dark showreel hero over a work grid: real client colour carries the page, and JK's own chrome stays quiet in three inks so that the colour stays the clients'.\n\nThe board is bright white. Blades are pill-ended strips with the client's name running along their length, read from the rivet outward, and a small square window showing real work. Further down, each client's blade becomes a full-width panel in that client's colour, and on desktop each swings in over the last from a pivot off the bottom-left, the way the next blade of a card turns out. The two buyer doors, the proof (the printed back of the card), the studio and the footer are more blades on the same rivet: the same pill ends, the same 2.25rem shoulders, the same orange rivet dot.\n\nRejected outright: the v7 \"drawing office\" look (plain, template-like, not premium), dark showreel heroes, stock or AI imagery, gradients and glow.",
+    "keyCharacteristics": [
+      "Three chrome inks only: ink, white, JK orange. Client colour lives on blades and case panels.",
+      "Flat fills everywhere; depth comes from overlap and rotation, never from drop shadows.",
+      "Pill ends and 2.25rem shoulders on every surface that is a \"blade\".",
+      "One wide, heavy, stretched grotesque (Mona Sans) does all the talking.",
+      "Real work in every window, at real scale."
+    ],
+    "rules": [
+      { "name": "The Three Inks Rule", "body": "Chrome (header, buttons, links, rules, footer, focus) uses only ink, white and JK orange plus their two tints on ink. Any other colour on the page must belong to a client.", "section": "colors" },
+      { "name": "The Flat Fill Rule", "body": "Client colours are solid fills. No gradients, tints, glows or overlays on a blade or case panel.", "section": "colors" },
+      { "name": "The Wide Voice Rule", "body": "Display sizes are always stretched (width 115% or more) and tightly tracked; body text never is.", "section": "typography" },
+      { "name": "The No Lift Rule", "body": "Nothing floats. A blade moves (lifts 0.9rem along its own length, swings, fans) but never casts a shadow.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep chrome to ink (#1C1B19), white (#FFFFFF) and JK orange (#E8681A).",
+      "Do give every client its own flat fill sampled from its real work, with ink text on light fills and white on dark.",
+      "Do end blades, buttons and windows in pills (999px) and give panels 2.25rem shoulders.",
+      "Do set display type in Mona Sans at width 115% to 125%, weight 800 to 850, tracking -0.02em to -0.035em.",
+      "Do put a JK-orange rivet at the base of any new blade-like surface.",
+      "Do show real JK work in every image window.",
+      "Do honour reduced motion: the fan renders open and the cases render stacked without animation."
+    ],
+    "donts": [
+      "Don't use drop shadows, glow or gradients on blades or panels; rings (`0 0 0 Npx`) are the only shadows.",
+      "Don't open with a dark showreel hero over a work grid.",
+      "Don't put white text on JK orange.",
+      "Don't introduce a chrome colour that is not ink, white or JK orange.",
+      "Don't use stock or AI imagery.",
+      "Don't wrap the fan or the work rows; they scroll sideways."
+    ]
+  }
+}
