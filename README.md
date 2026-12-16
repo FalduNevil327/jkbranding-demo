@@ -1,14 +1,20 @@
 # JK Branding website prototype
 
-A clickable website prototype for JK Branding (India) Pvt. Ltd., prepared by Wonder Media Solutions. Pages: Home, Work, four case studies (Shyamal Group, Orbit Seven, Atithi Heights, Senisto), Services, About and Contact. The idea: one team makes a brand at every size, from a 9 cm visiting card to a 150 m² exhibition stall, opening on a real JK building hoarding, then a wall of real work.
+A clickable website prototype for JK Branding (India) Pvt. Ltd., prepared by Wonder Media Solutions.
 
-All work, names and figures come from jkbrandingindia.com. No stock or AI-generated images are used. The forms are not connected.
+**Live: https://faldunevil327.github.io/jkbranding-demo/** (opens version 10, the final prototype, in `v10/`)
 
-**The main link opens version 10, the final prototype** (`v10/`). The pages in the root folder only redirect there. The earlier design described above is version 6, kept in `v6/` (live at `/v6/`).
+Nine pages: Home, Work, Services, About, Contact and four case studies (Shyamal Group, Orbit Seven, Atithi Heights, Senisto). All work, names and figures come from jkbrandingindia.com; no stock or AI-generated images are used. The contact form opens WhatsApp or email with the message filled in. The site itself stores and sends nothing.
+
+The pages in the root folder only redirect to `v10/`. The `main` branch is the live site. The `demo` branch holds the same site plus the design system (`DESIGN.md`), product notes (`PRODUCT.md`), v10 source files and screenshots.
+
+## Version 6
+
+The photo hero version, in `v6/` (live at `/v6/`): a real JK building hoarding fills the first screen, followed by a wall of real work. Its forms are not connected.
 
 ## Version 7 (new home page)
 
-The new home page is in `v7/` (live at `/v7/`). Only the home page is new so far; its menu links open the current inner pages, which keep the earlier style until they are redesigned.
+The new home page is in `v7/` (live at `/v7/`). Only the home page is new; its inner pages keep the version 6 style.
 
 ## Version 8 (shade card home page)
 
