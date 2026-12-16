@@ -23,7 +23,7 @@ tabs = [("stalls","Exhibition stalls","We design the stall, show it to you in 3D
         ("identity","Logos and identity","A logo, colours and stationery that the rest of your brand can grow from.","Start with a logo", ["Logo","Colours","Stationery","Rebrands"])]
 tab_btns = "".join(f'<button type="button" role="tab" id="t-{k}" aria-controls="p-{k}" aria-selected="{"true" if i==0 else "false"}"{"" if i==0 else " tabindex=-1"}>{n} <small>{len(by(k))}</small></button>' for i,(k,n,_,_,_) in enumerate(tabs))
 def pane(i, k, n, d, cta, inc):
-    ws = by(k)[:6]
+    ws = by(k)
     figs = "".join(f'<figure class="v__f{" is-on" if j==0 else ""}">{img(w, lazy=not (i==0 and j==0))}<figcaption><b>{E(w[3])}</b><span>{E(w[4])}</span></figcaption></figure>' for j,w in enumerate(ws))
     th = "".join(f'<li><button type="button" data-v="{j}" aria-label="Show {E(w[3])}, {E(w[4])}"{" aria-current=true" if j==0 else ""}><img src="img/{w[0]}" alt="" width="{w[1]}" height="{w[2]}" loading="lazy"></button></li>' for j,w in enumerate(ws))
     return f'''<div class="pane" role="tabpanel" id="p-{k}" aria-labelledby="t-{k}"{"" if i==0 else " hidden"}>
@@ -322,16 +322,6 @@ JS = r"""
 
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'add10.py'),encoding='utf-8').read())
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'add11.py'),encoding='utf-8').read())
-doc = f'''<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JK Branding: brands that stop people in the aisle</title>
-<meta name="description" content="JK Branding designs and delivers logos, brochures, social posts, hoardings and exhibition stalls for builders and manufacturers. Offices in Rajkot, Ahmedabad, Jamnagar and Delhi.">
-<link rel="icon" href="img/favicon.png">
-<style>{CSS}</style></head>
-<body id="top">{BODY}
-<script src="js/gsap.min.js"></script>
-<script src="js/ScrollTrigger.min.js"></script>
-<script>{JS}</script>
-</body></html>'''
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'pages.py'),encoding='utf-8').read())
 open(OUT, "w", encoding="utf-8").write(doc)
 print("ok", len(doc))
