@@ -7,7 +7,7 @@
 web
 
 ## Stack
-Static HTML/CSS/JS, hosted on GitHub Pages (jkbranding-demo repo, one folder per prototype version). GSAP + ScrollTrigger available; heavier libraries (Three.js) allowed when they earn their weight. (Delegated: the user dropped "plain HTML, no CMS" as a fixed rule, so the stack stays static by choice, not by constraint.)
+Static HTML/CSS/JS, hosted on GitHub Pages (jkbranding-demo repo, one folder per prototype version). v10 is generated with Python (`v10-src/gen10.py`). GSAP + ScrollTrigger on the home page; the 3D stall is CSS, so Three.js was not needed. (Delegated: the user dropped "plain HTML, no CMS" as a fixed rule, so the stack stays static by choice, not by constraint.)
 
 ## Users
 Two buyer groups, equally important on the home page (confirmed 2026-12-11):
@@ -26,19 +26,19 @@ Buyers compare JK with other stall builders (Stall Designs, Accord Exhibit, Wood
 
 ## Capabilities and Constraints
 - Services: brand identity, print, social media and digital, hoardings and kiosks, ads/photo/video, exhibition stalls (design, 3D, fabrication, on-site build).
-- Forms are not connected in the prototype.
+- The v10 contact form writes the message and opens WhatsApp or email with it. The site stores and sends nothing.
 - Standard-format sizes (card, post, brochure, ad, hoarding) are not confirmed by JK; stall sizes come from JK's expo list.
-- Open: JK's Google Business Profile link; client logo permissions; photos of built stalls (only 3D renders today).
+- Waiting on JK: Google Business Profile link; permission to name the clients on About; issuer and year of the award; photos of finished stalls (only 3D designs today).
 
 ## Brand Commitments
 - JK logo and logo orange (#E8681A) stay (confirmed 2026-12-11).
 - Only real JK work and figures from jkbrandingindia.com; no stock or AI images (confirmed 2026-12-11).
-- The user rejected v7 for being too plain and safe, looking like other agencies, a weak main idea, and not premium enough (2026-12-11). The headline is open; "We make brands stand out." no longer binds.
+- Direction (2026-12-16): rich and full. v7 and v8 were too plain and simple; v10 combines the v9 previews B (expo hall) and C (magazine) and is the final prototype for client approval. Home headline: "Brands that stop people in the aisle."
 - JK's own lines: "make our customers feel WoW"; "Build your brand's journey".
 
 ## Evidence on Hand
-- Work images: `prototype-v7/img/` (work/, projects/, stalls/, line/), all from jkbrandingindia.com: Shyamal Group campaign (hoardings, brochures, posts, shops), Orbit Seven, Atithi Heights, Marvel Plus, Pusti Hills, Radhika, Keshav, Wings, Gokul, Krishna, Park; 3D stall renders for Alfa Foundry, Sunbond & Versil, Plasma Induction, Senisto, Into AI, Navitas Solar, Livolla Granito, Rakshitam, Western Railway.
-- Expo list with client, expo, city, year and m² (21 stalls, 2025-2026): in `prototype-v6/services.html`.
+- Work images: `prototype-v10/img/`, all from jkbrandingindia.com: Shyamal Group campaign (hoardings, brochures, posts, shops), Orbit Seven, Atithi Heights, Marvel Plus, Pusti Hills, Radhika, Keshav, Wings, Gokul, Krishna, Park; 3D stall renders for Alfa Foundry, Sunbond & Versil, Plasma Induction, Senisto, Into AI, Navitas Solar, Livolla Granito, Rakshitam, Western Railway.
+- Expo list with client, expo, city, year and m² (21 stalls, 2025-2026): in `prototype-v10/services.html`.
 - Figures as JK states them: 17+ years, Excellent on Google from 289 reviews, 30+ expos in 13 cities, award "Best Creative & Innovative Branding Agency of the Year" (issuer and year unknown).
 - Three short Google review quotes (Manish Ghadiya, Shivam Investment, Hitesh Sagpariya). Office reception photo. Four office addresses and phone numbers.
 - Absent, do not fabricate: client logos, built-stall photos, project counts, prices, lead times, longer testimonials.
