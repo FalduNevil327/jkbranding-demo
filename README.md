@@ -20,4 +20,4 @@ Three "rich and full" home page directions, each showing the opening screen and 
 
 ## Version 10 (home page combining previews B and C)
 
-A full home page in `v10/` (live at `/v10/`) that mixes the two previews the client liked: B's dark expo hall with moving real work, set inside C's tile grid, and C's service tabs, each with a viewer of real pieces. The menu jumps to sections on this page.
+A full home page in `v10/` (live at `/v10/`) that mixes the two previews the client liked: B's dark expo hall with moving real work, set inside C's tile grid, and C's service tabs, each with a viewer of real pieces. It also has the 3D stall size picker and "See your brand on it". This is the final prototype: Work, Services, About, Contact and four case studies are built in the same style, and the contact form opens WhatsApp or email with the message filled in.
